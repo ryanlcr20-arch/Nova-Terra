@@ -1,5 +1,5 @@
-<img src="Nova Terra_ A Reference Document/media/image33.png"
-style="width:6.4973in;height:3.20975in" /><img src="Nova Terra_ A Reference Document/media/image46.png"
+<img src="Nova Terra_ A Reference Document/media/image29.png"
+style="width:6.4973in;height:3.20975in" /><img src="Nova Terra_ A Reference Document/media/image52.png"
 style="width:6.5in;height:3.01389in" />
 
 ## ABSTRACT
@@ -239,7 +239,7 @@ like it.**
   largest lake) largely bordering Canausbel but with a Rapusian coast,
   known for caviar and oil production.
 
-<img src="Nova Terra_ A Reference Document/media/image52.jpg"
+<img src="Nova Terra_ A Reference Document/media/image66.jpg"
 style="width:6.5in;height:4.25in" />
 
 **Living Tanks**: A somewhat rare order (*Metallostraca*) of Nova
@@ -3520,7 +3520,7 @@ disablement of Selective Availability.</th>
 
 ### Tankism
 
-<img src="Nova Terra_ A Reference Document/media/image61.png"
+<img src="Nova Terra_ A Reference Document/media/image62.png"
 style="width:0.8694in;height:1.68303in" />
 
 **Tankism:** The dominant religion of Nova Terra, with a presence on
@@ -3805,10 +3805,10 @@ end of the “barrel” with belfries to call the faithful to worship.
 
 ## DIPLOMACY
 
-<img src="Nova Terra_ A Reference Document/media/image32.png"
+<img src="Nova Terra_ A Reference Document/media/image26.png"
 style="width:6.5in;height:3.01389in" />
 
-<img src="Nova Terra_ A Reference Document/media/image31.png"
+<img src="Nova Terra_ A Reference Document/media/image30.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Community of Nations (CoN):** An international organisation that
@@ -3896,7 +3896,7 @@ especially unsavoury but are also useful allies at the same time, they
 usually attempt to groom them into being a more palatable ally first
 before launching a coup if they resist.
 
-<img src="Nova Terra_ A Reference Document/media/image30.png"
+<img src="Nova Terra_ A Reference Document/media/image32.png"
 style="width:3.93773in;height:1.9685in" />
 
 **Taunfurt Pact:** A Rapusia-led conservative, realist and
@@ -3927,7 +3927,7 @@ by realpolitik, including overthrowing a democratically elected
 leftist-liberal coalition government in Central Hydra in 1952 to install
 a military dictatorship aligned with their interests there.
 
-<img src="Nova Terra_ A Reference Document/media/image27.png"
+<img src="Nova Terra_ A Reference Document/media/image34.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Socialist International:** A Canausbel-led alliance of socialist and
@@ -4137,7 +4137,7 @@ the more notable examples:
 
 “En Dieu nous confions” (printed on banknotes and licence plates)
 
-<img src="Nova Terra_ A Reference Document/media/image20.png"
+<img src="Nova Terra_ A Reference Document/media/image1.png"
 style="width:2.95276in;height:1.9685in" />
 
 Pop. 208.28M \| GDP ₡682.45bn (₡686.2bn including Nouméa) \| Per capita
@@ -4501,7 +4501,7 @@ the original UTP established in 1729:
   to in Britannian-language sources as Tank City. According to many, the
   economic capital of the world. Home to landmarks like the Rose Palace
   (residence of the President), the Tank City Stock Exchange (also known
-  as La Bourse; the largest securities exchange in the world by market
+  as *La Bourse;* the largest securities exchange in the world by market
   cap), Federation Tower (the tallest building in the world), the United
   Provinces Capitol, Republic Square (the most famous plaza in the
   world) and the Statue of Unity. Affectionately dubbed the Big Apple
@@ -4643,7 +4643,7 @@ Nine.
 
 “Gott mit uns”
 
-<img src="Nova Terra_ A Reference Document/media/image58.png"
+<img src="Nova Terra_ A Reference Document/media/image65.png"
 style="width:2.95276in;height:1.9685in" />
 
 Pop. 315.29M (461.28M with dependencies) \| GDP ₡439.2bn (₡444.67bn
@@ -5201,7 +5201,7 @@ protected languages under the revised Rapusian constitution of 1950.
 
 “Свобода, равенство, братство”
 
-<img src="Nova Terra_ A Reference Document/media/image17.png"
+<img src="Nova Terra_ A Reference Document/media/image6.png"
 style="width:3.93701in;height:1.9685in" />
 
 Pop. 294.65M \| GDP ₡372.43bn \| Per capita ₡1,264 \| Gini 28 \|
@@ -5683,7 +5683,7 @@ Mossovian, etc.), which are written in Universal Script.
 
 “Semper unita, semper eadem”
 
-<img src="Nova Terra_ A Reference Document/media/image13.png"
+<img src="Nova Terra_ A Reference Document/media/image8.png"
 style="width:3.27952in;height:1.9685in" />
 
 Pop. 72.7M (92.79M with dependencies) \| GDP ₡163.58bn (₡192.61bn
@@ -6346,7 +6346,7 @@ Canausbelite family have followed suit aside from Canausbelite itself.
 
 ### Empire of Dai-Koku
 
-<img src="Nova Terra_ A Reference Document/media/image39.png"
+<img src="Nova Terra_ A Reference Document/media/image40.png"
 style="width:2.95462in;height:1.9685in" />
 
 Pop. 138.08M \| GDP ₡139.46bn \| Per capita ₡1,010 \| Gini 43 \|
@@ -6545,7 +6545,7 @@ Daikoku-Ishanis War), a major sore spot in Ishani relations.
 
 “Ealle for Folcland”
 
-<img src="Nova Terra_ A Reference Document/media/image8.png"
+<img src="Nova Terra_ A Reference Document/media/image15.png"
 style="width:3.28001in;height:1.9685in" />
 
 Pop. 61.9M \| GDP ₡121.75bn \| Per capita ₡1,967 \| Gini 30 \| Territory
@@ -6720,7 +6720,7 @@ as being the country bumpkin of world languages.
 
 “受命於天 既壽永昌”
 
-<img src="Nova Terra_ A Reference Document/media/image21.png"
+<img src="Nova Terra_ A Reference Document/media/image60.png"
 style="width:2.95462in;height:1.9685in" />
 
 Pop. 548.91M \| GDP ₡117.47bn \| Per capita ₡214 \| Gini 53 \| Territory
@@ -6906,7 +6906,7 @@ Putonghua) is used.
 
 “Ordo et progressio”
 
-<img src="Nova Terra_ A Reference Document/media/image40.png"
+<img src="Nova Terra_ A Reference Document/media/image42.png"
 style="width:3.93939in;height:1.9685in" />
 
 Pop. 88.3M \| GDP ₡95.81bn \| Per capita ₡1,085 \| Gini 56 \| Territory
@@ -7138,7 +7138,7 @@ Michaelis Tremblaius.
 
 “Istina prevladava”
 
-<img src="Nova Terra_ A Reference Document/media/image43.png"
+<img src="Nova Terra_ A Reference Document/media/image27.png"
 style="width:3.93939in;height:1.9685in" />
 
 Pop. 222.13M \| GDP ₡114.4bn \| Per capita ₡515 \| Gini 34 \| Territory
@@ -7248,7 +7248,7 @@ However, the Timernondese still feel very strong attachment towards
 their own state within the federation, and many view Timernond as a
 multinational state.
 
-<img src="Nova Terra_ A Reference Document/media/image7.png"
+<img src="Nova Terra_ A Reference Document/media/image35.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Monte Bianco:** An infamously politically unstable, fiercely
@@ -7288,7 +7288,7 @@ The flag of Monte Bianco is unusual in that it is principally formed by
 triangles, with the largest triangle being a white isosceles triangle
 between a green and a red one, with a golden fleur-de-lys in the middle.
 
-<img src="Nova Terra_ A Reference Document/media/image54.png"
+<img src="Nova Terra_ A Reference Document/media/image67.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Qurkia:** A West Libran military dictatorship and one-party state
@@ -7324,7 +7324,7 @@ capable of projecting power around Libra. The flag of Qurkia is a
 horizontal triband of green, white and orange, with three golden stars
 in the middle. Capital: Aleasima.
 
-<img src="Nova Terra_ A Reference Document/media/image2.png"
+<img src="Nova Terra_ A Reference Document/media/image17.png"
 style="width:3.125in;height:2.08333in" />
 
 **North Contana:** A nationalist and neutral unitary parliamentary
@@ -7360,7 +7360,7 @@ to never speak of this ever again. The North Contanan language is
 closely related to the Contanan language spoken in Contana but has
 retained more antique features. Capital: Nordhavn.
 
-<img src="Nova Terra_ A Reference Document/media/image28.png"
+<img src="Nova Terra_ A Reference Document/media/image20.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Horonyia:** The world’s largest island nation (archipelagic, with
@@ -7395,7 +7395,7 @@ century took quite a bit of Otter land. The flag of Horonyia is white,
 with two red isosceles triangles that extend from the fly and the hoist
 and meet in the middle, with an eagle in the middle. Capital: Silisol.
 
-<img src="Nova Terra_ A Reference Document/media/image1.png"
+<img src="Nova Terra_ A Reference Document/media/image16.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Skiyia:** An authoritarian West Columban constitutional monarchy that
@@ -7440,7 +7440,7 @@ triband of red, yellow and blue (with the yellow stripe taking up half
 of the height of the flag), with a black eagle in the middle but closer
 to the hoist side. Capital: Augusta.
 
-<img src="Nova Terra_ A Reference Document/media/image47.png"
+<img src="Nova Terra_ A Reference Document/media/image45.png"
 style="width:3.93701in;height:1.9685in" />
 
 **New Skiyia:** Nominally a viceroyalty and the last remnant of the
@@ -7471,7 +7471,7 @@ is blue and white per saltire and prominently features a red saltire,
 with a small crown of Skiyia just above that saltire. Capital: Nueva
 Alacante.
 
-<img src="Nova Terra_ A Reference Document/media/image62.png"
+<img src="Nova Terra_ A Reference Document/media/image64.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Central Land:** A tropical, minarchist island democracy and a federal
@@ -7504,7 +7504,7 @@ linguists, it is a useful reminder that humans are not native to Nova
 Terra. Principally Vounist in religion. The flag of Central Land is
 quartered black and gold. Capital: Vlanderleen.
 
-<img src="Nova Terra_ A Reference Document/media/image45.png"
+<img src="Nova Terra_ A Reference Document/media/image14.png"
 style="width:2.95276in;height:1.96991in" />
 
 **Sharisam:** An unusually dense and highly populated oligarchic
@@ -7526,7 +7526,7 @@ Eastern Tankist, as it is the homeland of the denomination. The flag is
 principally green, with golden threading horizontally dividing the flag
 into thirds, with a golden scimitar being the charge. Capital: Colconda.
 
-<img src="Nova Terra_ A Reference Document/media/image41.png"
+<img src="Nova Terra_ A Reference Document/media/image43.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Cartegenia:** A Ustayaris (“master-race”) democracy with aristocratic
@@ -7565,7 +7565,7 @@ triband of white, black and red, with a square blue canton that is wide
 as the stripes, with five stars organised in an X pattern (with the
 middle star being the largest). Capital: Cape Phoenice.
 
-<img src="Nova Terra_ A Reference Document/media/image14.png"
+<img src="Nova Terra_ A Reference Document/media/image7.png"
 style="width:3.28001in;height:1.9685in" />
 
 **Kannan:** A libertarian frontier republic; marked by hedonism, oil and
@@ -7601,7 +7601,7 @@ concentrated. The flag of Kannan is a horizontal triband of white, sky
 blue and red, with a black chevron with a white star, tilted slightly.
 Capital: St-Magdalen.
 
-<img src="Nova Terra_ A Reference Document/media/image67.png"
+<img src="Nova Terra_ A Reference Document/media/image55.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Kingerse:** An industrial and constitutionally neutral federal
@@ -7633,7 +7633,7 @@ tricolour of green, white and red. The currency is the florin, which was
 decimalised in 1901 and now is one of the most popular currencies on the
 forex market due to its stability. Capital: Kuusaaq.
 
-<img src="Nova Terra_ A Reference Document/media/image16.png"
+<img src="Nova Terra_ A Reference Document/media/image4.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Konnelia:** A socialist, southeast Antarean, largely tropical nation
@@ -7667,7 +7667,7 @@ characters. The flag of Konnelia is largely red, with a large red
 eight-pointed star with a golden border containing a golden hammer and
 sickle, with some laurels below that star. Capital: Chongjin.
 
-<img src="Nova Terra_ A Reference Document/media/image10.png"
+<img src="Nova Terra_ A Reference Document/media/image9.png"
 style="width:2.95462in;height:1.9685in" />
 
 **West Quaristanicaval:** A democratic capitalist nation located on the
@@ -7697,7 +7697,7 @@ flag of West Quaristanicaval features a vertical triband of sky blue and
 white, with a golden eight-pointed star in the middle. Capital: Santa
 Anna.
 
-<img src="Nova Terra_ A Reference Document/media/image48.png"
+<img src="Nova Terra_ A Reference Document/media/image49.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Pangarap:** A totalitarian indigenist military dictatorship; the most
@@ -7740,7 +7740,7 @@ as part of the project of “de-imperialisation” and the rebirth of
 triband of red, white and green, with a white disc containing a black
 sword pointed upwards. Capital: Lago Salgado.
 
-<img src="Nova Terra_ A Reference Document/media/image42.png"
+<img src="Nova Terra_ A Reference Document/media/image31.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Democria:** A chaotic, ochlocratic and ostensibly progressive state
@@ -7769,7 +7769,7 @@ northern coast, which it has managed to somewhat use to mixed results.
 The flag of Democria is a flag with five stripes; three sky blue and two
 white. Capital: Democria City, formerly San Miguel.
 
-<img src="Nova Terra_ A Reference Document/media/image15.jpg"
+<img src="Nova Terra_ A Reference Document/media/image10.jpg"
 style="width:3.27952in;height:1.9685in" />
 
 **Fillerant:** A small, heavily industrialised and mountainous monarchy
@@ -7792,7 +7792,7 @@ Rapusia and remaining tensions with Skiyia over annexed North Savantia.
 However, Fillerant remains firmly neutral for the time being, and is in
 fact a member of the Neutrality Pact. Capital: Scuorla.
 
-<img src="Nova Terra_ A Reference Document/media/image53.png"
+<img src="Nova Terra_ A Reference Document/media/image57.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Pacifica:** A decently large island nation governed by a relatively
@@ -7819,7 +7819,7 @@ officially designed to merely advise the King. Surprisingly, it accepted
 Konnelia’s invitation to join the Southeast Antarean Economic Union
 despite the objections of Rapusia. Capital: Majarna.
 
-<img src="Nova Terra_ A Reference Document/media/image36.png"
+<img src="Nova Terra_ A Reference Document/media/image24.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Aarbrau:** A small, matriarchal South Hydran parliamentary monarchy.
@@ -7868,7 +7868,7 @@ increasing desertion rates amongst adult soldiers. The flag of Traroria
 is split per pale in blue and white, with the blue portion having a red
 star with a golden border. Capital: Trarormen.
 
-<img src="Nova Terra_ A Reference Document/media/image49.png"
+<img src="Nova Terra_ A Reference Document/media/image50.png"
 style="width:2.9538in;height:1.9685in" />
 
 **Cavalistan:** A left-wing nationalist, Bourquist and desertic country
@@ -7890,7 +7890,7 @@ Libra as it did long ago. The flag of Cavalistan is a tricolour, with a
 red field, a blue canton and five golden stars in that canton in an X
 pattern like on the flag of Cartegenia. Capital: Har-Imina.
 
-<img src="Nova Terra_ A Reference Document/media/image3.png"
+<img src="Nova Terra_ A Reference Document/media/image36.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Kekistan:** An authoritarian-conservative and occasionally
@@ -7911,7 +7911,7 @@ worshiped a god named Kek, who gave the country its current name. The
 flag of Kekistan is a horizontal tricolour of black, white and green.
 Capital: Gorazin.
 
-<img src="Nova Terra_ A Reference Document/media/image57.png"
+<img src="Nova Terra_ A Reference Document/media/image46.png"
 style="width:3.51477in;height:1.9685in" />
 
 **Jesusland:** A theodemocratic republic in West Libra, with Qurkia to
@@ -7936,7 +7936,7 @@ the cardinal directions and the fourfold path of redemption for
 humanity), with a red field, a yellow saltire and a yellow cross.
 Capital: Istenhegyi.
 
-<img src="Nova Terra_ A Reference Document/media/image65.png"
+<img src="Nova Terra_ A Reference Document/media/image47.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Trade Confederacy (Salmana):** A small mercantile oligarchy on the
@@ -7953,7 +7953,7 @@ disgruntled unpaid intern. In contrast, many outside the FNA believe
 that the unpaid intern was paid by OSIS to perform the assassination in
 a win-win deal. Capital: Salmana.
 
-<img src="Nova Terra_ A Reference Document/media/image22.png"
+<img src="Nova Terra_ A Reference Document/media/image33.png"
 style="width:3.14916in;height:1.9685in" />
 
 **Central Hydra:** A federal republic located in Central Hydra (formerly
@@ -7977,7 +7977,7 @@ corruption. The flag of Central Hydra features a horizontal triband of
 sky blue and white, with five sky blue stars in the blue stripe.
 Capital: Ciudad Maria.
 
-<img src="Nova Terra_ A Reference Document/media/image63.png"
+<img src="Nova Terra_ A Reference Document/media/image56.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Flipadossa:** A socialist military dictatorship located in South
@@ -8006,7 +8006,7 @@ by Pangarap since 1935. Their flag is a horizontal tricolour of red,
 blue and yellow, with a white disc with golden laurel leaves and a red
 star. Capital: Floresti.
 
-<img src="Nova Terra_ A Reference Document/media/image29.png"
+<img src="Nova Terra_ A Reference Document/media/image28.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Ataraxia:** A republic located just south of Canausbel, home to a very
@@ -8026,7 +8026,7 @@ strong economic growth derived from industrialisation funded by
 Canausbel. The flag of Ataraxia features a vertical tricolour of black,
 white and red, with a gold medallion in the middle. Capital: Alexandria.
 
-<img src="Nova Terra_ A Reference Document/media/image60.png"
+<img src="Nova Terra_ A Reference Document/media/image61.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Dupeland:** An impoverished theocratic monarchy and one of the
@@ -8046,7 +8046,7 @@ internationally isolated in the aftermath of the Great War. The flag of
 Dupeland is a horizontal tricolour of red, green and yellow, with the
 crown of Dupeland in the upper hoist. Capital: Auranga.
 
-<img src="Nova Terra_ A Reference Document/media/image5.png"
+<img src="Nova Terra_ A Reference Document/media/image3.png"
 style="width:2.9292in;height:1.9685in" />
 
 **Spezia** (formerly known as Isla Carlos)**:** A countercultural
@@ -8078,7 +8078,7 @@ Democria since the latter’s establishment. Socialist International
 observer. The flag features an orange, white and blue tricolour with two
 stars (orange and blue). Capital: Keanu City, formerly Ciudad Carlos.
 
-<img src="Nova Terra_ A Reference Document/media/image50.png"
+<img src="Nova Terra_ A Reference Document/media/image54.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Syudd:** An immensely corrupt federal state in East Libra that was
@@ -8118,7 +8118,7 @@ into Dupeland and Rapusian Libra in 1980, Rapusia and Dupeland launched
 a joint “Special Military Operation” that toppled the regime and placed
 it under a puppet state.
 
-<img src="Nova Terra_ A Reference Document/media/image24.png"
+<img src="Nova Terra_ A Reference Document/media/image25.png"
 style="width:3.93939in;height:1.9685in" />
 
 **Free Cities:** A decentralised federation of mercantile city-states in
@@ -8147,7 +8147,7 @@ claimant to Marie Augusta, Prince Charles of Rapusia, was the Archon for
 a while after the end of that war until his death in 1768. Capital:
 Ildun.
 
-<img src="Nova Terra_ A Reference Document/media/image55.png"
+<img src="Nova Terra_ A Reference Document/media/image53.png"
 style="width:3.93939in;height:1.9685in" />
 
 **Suleymania:** A north Libran emirate and an elective monarchy made of
@@ -8166,7 +8166,7 @@ Rafaristan War which, incidentally, exposed Suleymania’s own
 spectacular, almost buffoonish military incompetence, dubbed cliché by
 Tankian defence analysts. Capital: Jaffa.
 
-<img src="Nova Terra_ A Reference Document/media/image6.png"
+<img src="Nova Terra_ A Reference Document/media/image5.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Kirbistan:** A small South Hydran state that was once a Skiyian colony
@@ -8183,7 +8183,7 @@ state. Rivals with Flipadossa even under Skiyian rule, with border
 skirmishes regularly occurring between the two nations over their
 disputed territories. Capital: Ecuador.
 
-<img src="Nova Terra_ A Reference Document/media/image37.png"
+<img src="Nova Terra_ A Reference Document/media/image44.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Androsia:** An aggressively patriarchal nation where women are legally
@@ -8218,7 +8218,7 @@ speaking a more conservative form called Katharevousa (in contrast to
 the dialect of Atlantis, called Demotic). The flag of Androsia
 prominently features the male symbol. Capital: Andropolis.
 
-<img src="Nova Terra_ A Reference Document/media/image35.png"
+<img src="Nova Terra_ A Reference Document/media/image38.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Gyattisland:** A federation of tribal kingdoms (itself ruled by an
@@ -8235,7 +8235,7 @@ basis of the name of the country in the Britannian-speaking world),
 which coincidentally aligns with the native name for the region
 (Gyataman). Capital: Gwera.
 
-<img src="Nova Terra_ A Reference Document/media/image51.png"
+<img src="Nova Terra_ A Reference Document/media/image63.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Varengia:** A diverse, autocratic kingdom in East Libra that is one of
@@ -8253,7 +8253,7 @@ well-known for his lavish ceremonies despite his country being severely
 impoverished and often fighting itself. A founding member of the
 Taunfurt Pact. Capital: Sumbaku.
 
-<img src="Nova Terra_ A Reference Document/media/image25.png"
+<img src="Nova Terra_ A Reference Document/media/image22.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Undestanindestre:** A small, mountainous, technocratic monarchy in
@@ -8265,7 +8265,7 @@ nationalist, republican insurgency sponsored by Ishanis, violently
 repressed with the support of Canausbelite military advisors. Capital:
 Ordon.
 
-<img src="Nova Terra_ A Reference Document/media/image66.png"
+<img src="Nova Terra_ A Reference Document/media/image39.png"
 style="width:2.62584in;height:1.9685in" />
 
 **Shirekia:** A small island theocracy under Canausbelite protection.
@@ -8278,7 +8278,7 @@ prosperous due to its strategic position where the Ataraxian Sea and the
 Timernondese Ocean meet, thus allowing it to control the
 Annular-Timernondese trade. Capital: Honhon.
 
-<img src="Nova Terra_ A Reference Document/media/image38.png"
+<img src="Nova Terra_ A Reference Document/media/image59.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Maralgorange:** An oligarchic harbour city-state enclaved by Democria
@@ -8299,7 +8299,7 @@ and the poor, the exploitation of foreign labourers and the gaudiness of
 the place. It is officially neutral and part of the Neutrality Pact, but
 in practice is somewhat pro-Rapusia.
 
-<img src="Nova Terra_ A Reference Document/media/image59.png"
+<img src="Nova Terra_ A Reference Document/media/image58.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Rafaristan:** A semi-constitutional monarchy located on the west coast
@@ -8333,7 +8333,7 @@ Named after a local pagan trickster deity named Eram, with Erama being
 “the land of the followers of Eram.” Much of the north is occupied by
 the Khalian Desert. Capital: Birsh.
 
-<img src="Nova Terra_ A Reference Document/media/image23.png"
+<img src="Nova Terra_ A Reference Document/media/image41.png"
 style="width:2.09834in;height:1.5748in" />
 
 **Karpia:** A socially liberal island nation in the Hydran Sea region.
@@ -8351,7 +8351,7 @@ Democria, the original inhabitants of the region were accepted into
 society, even if it caused strife later on. However, censorship,
 populism and corruption remain pervasive. Capital: Sorelhel.
 
-<img src="Nova Terra_ A Reference Document/media/image34.png"
+<img src="Nova Terra_ A Reference Document/media/image37.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Elitamji:** A former Rapusian protectorate (though still a Rapusian
@@ -8374,7 +8374,7 @@ almost all imports being heavily restricted. However, it does export raw
 materials and precious metals, along with horticultural products that
 can be easily grown in its tropical climate. Capital: Mjimkuu.
 
-<img src="Nova Terra_ A Reference Document/media/image56.png"
+<img src="Nova Terra_ A Reference Document/media/image51.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Bazookia (Bazoukia):** A small federation of 180 communes with no
@@ -8396,7 +8396,7 @@ during the Great War, meaning that when they have disputes, they can get
 *violent*, to the point that most Bazookians would probably say that a
 civil war will happen soon. Capital: Bandar Khoras.
 
-<img src="Nova Terra_ A Reference Document/media/image4.png"
+<img src="Nova Terra_ A Reference Document/media/image13.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Otterburg:** A small island nation to the southeast of Horonyia and
@@ -8436,7 +8436,7 @@ Dai-Kokuese megacorporations buy their resources. The flag of Otterburg
 has three yellow stripes on a red field, with a blue band on the hoist
 bearing an otter argent regardant. Capital: Admiralty District.
 
-<img src="Nova Terra_ A Reference Document/media/image26.png"
+<img src="Nova Terra_ A Reference Document/media/image21.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Linnia:** An even smaller and more isolationist mountain kingdom
@@ -8451,7 +8451,7 @@ take. The people there are often shy and suspicious but are fairly
 decent people once you get to know them, a rarity on Nova Terra.
 Capital: Thkala.
 
-<img src="Nova Terra_ A Reference Document/media/image9.png"
+<img src="Nova Terra_ A Reference Document/media/image2.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Oblej:** A city-state under Community of Nations protection enclaved
@@ -8467,7 +8467,7 @@ about it to the CoN. Oblej is a major hub for commerce, shipping and
 industry and is one of the best places to spot tramp ships laying over
 in their routes around the world.
 
-<img src="Nova Terra_ A Reference Document/media/image44.png"
+<img src="Nova Terra_ A Reference Document/media/image48.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Almira:** A small, Qurkian-speaking archipelagic confederal republic
@@ -8483,7 +8483,7 @@ unconducive to intensive agriculture. As a result, the country is
 overcrowded, anarchic, impoverished and unequal. The subsistence economy
 is focused on hunting, forestry and fishing. Capital: Mordoni.
 
-<img src="Nova Terra_ A Reference Document/media/image64.png"
+<img src="Nova Terra_ A Reference Document/media/image23.png"
 style="width:2.6252in;height:1.9685in" />
 
 **Cavella Islands:** A small volcanic archipelagic republic located off
@@ -8827,7 +8827,7 @@ and commercial banking and bans banks from doing both without some sort
 of Ishani wall that does not permit the transmission of information
 between them. Many countries also have their own securities exchanges,
 with the top stock exchanges by market capitalisation being the Tank
-City Stock Exchange (La Bourse) and the Lundburgh Stock Exchange, with
+City Stock Exchange *(La Bourse)* and the Lundburgh Stock Exchange, with
 emerging ones in Sternmark, Medyeva and Shinkyo. However, Columban
 countries prefer bank-led financing for their companies, though, so the
 rankings will naturally be somewhat skewed in favour of exchanges in
@@ -10296,7 +10296,9 @@ language. A table of the analogies is presented below:
 | Pangarapese              | Filipino                                  |
 | Dupelander               | Amharic                                   |
 | Low Rapusian             | Low German                                |
+| Hyera                    | Macedonian                                |
 | Atlantean                | Greek, including Demotic and Katharevousa |
+| Shiramese                | Slovenian                                 |
 | Tungchounese             | Cantonese                                 |
 | Contanan                 | Danish                                    |
 | White Rapusian           | Afrikaans                                 |
@@ -10317,6 +10319,7 @@ language. A table of the analogies is presented below:
 | Kekish                   | Georgian                                  |
 | Jesusese                 | Hungarian                                 |
 | Erdmarian                | Slovak                                    |
+| Bavorian                 | Kurdish                                   |
 | Erinese                  | Irish                                     |
 | Rashiri                  | Pashto                                    |
 | Lippenian                | Macedonian                                |
