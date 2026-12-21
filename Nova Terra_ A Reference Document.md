@@ -1,5 +1,5 @@
-<img src="Nova Terra_ A Reference Document/media/image29.png"
-style="width:6.4973in;height:3.20975in" /><img src="Nova Terra_ A Reference Document/media/image52.png"
+<img src="Nova Terra_ A Reference Document/media/image36.png"
+style="width:6.4973in;height:3.20975in" /><img src="Nova Terra_ A Reference Document/media/image50.png"
 style="width:6.5in;height:3.01389in" />
 
 ## ABSTRACT
@@ -20,89 +20,89 @@ take notes on things that you are likely to forget about Nova Terra.
 
 [**ABSTRACT 1**](#abstract)
 
-[**THE WORLD 4**](#the-world)
+[**THE WORLD 3**](#the-world)
 
 [**HISTORY 11**](#history)
 
-> [Timeline 17](#timeline)
+> [Timeline 16](#timeline)
 
-[**RELIGION 49**](#religion)
+[**RELIGION 51**](#religion)
 
-> [Tankism 49](#tankism)
+> [Tankism 51](#tankism)
 >
-> [Other Religions 52](#other-religions)
+> [Other religions 55](#other-religions)
 
-[**DIPLOMACY 54**](#diplomacy)
+[**DIPLOMACY 56**](#diplomacy)
 
-[**GREAT POWERS 61**](#great-powers)
+[**GREAT POWERS 63**](#great-powers)
 
 > [United Tank Provinces (UTP; Tankia)
-> 61](#united-tank-provinces-utp-tankia)
+> 63](#united-tank-provinces-utp-tankia)
 >
-> [Rapusian Empire 70](#rapusian-empire)
+> [Rapusian Empire 72](#rapusian-empire)
 >
-> [Canausbelite Republic 79](#canausbelite-republic)
+> [Canausbelite Republic 81](#canausbelite-republic)
 >
 > [Commonwealth of Britannia-Ireland
-> 87](#commonwealth-of-britannia-ireland)
+> 89](#commonwealth-of-britannia-ireland)
 >
-> [Puschinian Empire 96](#puschinian-empire)
+> [Puschinian Empire 98](#puschinian-empire)
 >
-> [Empire of Dai-Koku 99](#empire-of-dai-koku)
+> [Empire of Dai-Koku 101](#empire-of-dai-koku)
 >
-> [Federation of Diplomatians 103](#federation-of-diplomatians)
+> [Federation of Diplomatians 105](#federation-of-diplomatians)
 >
-> [Ishani Empire 106](#ishani-empire)
+> [Ishani Empire 109](#ishani-empire)
 >
-> [Auxurian Republic 110](#auxurian-republic)
+> [Auxurian Republic 113](#auxurian-republic)
 
-[**OTHER POWERS 114**](#other-powers)
+[**OTHER POWERS 117**](#other-powers)
 
 > [Socialist Federal Republic of Timernond
-> 114](#socialist-federal-republic-of-timernond)
+> 117](#socialist-federal-republic-of-timernond)
 
-[**ECONOMICS 147**](#economics)
+[**ECONOMICS 150**](#economics)
 
-[**STATISTICS 158**](#statistics)
+[**STATISTICS 161**](#statistics)
 
-> [Population (1963) 158](#population-1963)
+> [Population (1963) 161](#population-1963)
 >
-> [Nominal GDP (1963) 161](#nominal-gdp-1963)
+> [Nominal GDP (1963) 164](#nominal-gdp-1963)
 >
-> [Nominal GDP per capita (1963) 164](#nominal-gdp-per-capita-1963)
+> [Nominal GDP per capita (1963) 167](#nominal-gdp-per-capita-1963)
 >
 > [Nominal GNP (Morozow method, 1963)
-> 167](#nominal-gnp-morozow-method-1963)
+> 170](#nominal-gnp-morozow-method-1963)
 >
-> [Nominal GNP per capita (1963) 169](#nominal-gnp-per-capita-1963)
+> [Nominal GNP per capita (1963) 172](#nominal-gnp-per-capita-1963)
 >
-> [Military expenditures (1963) 172](#military-expenditures-1963)
+> [Military expenditures (1963) 175](#military-expenditures-1963)
 >
 > [Active military personnel (1963)
-> 173](#active-military-personnel-1963)
+> 176](#active-military-personnel-1963)
 >
-> [Nuclear warheads (1963) 174](#nuclear-warheads-1963)
+> [Nuclear warheads (1963) 177](#nuclear-warheads-1963)
 >
 > [Major banks by estimated assets (1963)
-> 174](#major-banks-by-estimated-assets-1963)
+> 177](#major-banks-by-estimated-assets-1963)
 >
 > [Major currency exchange rates (1963)
-> 175](#major-currency-exchange-rates-1963)
+> 178](#major-currency-exchange-rates-1963)
 >
 > [Credit ratings of Nova Terra (1963)
-> 175](#credit-ratings-of-nova-terra-1963)
+> 178](#credit-ratings-of-nova-terra-1963)
 
-[**MILITARY 177**](#military)
+[**MILITARY 180**](#military)
 
-[**CULTURE AND SOCIETY 186**](#culture-and-society)
+[**CULTURE AND SOCIETY 189**](#culture-and-society)
 
-[**INTERNATIONAL CRISES 208**](#international-crises)
+[**INTERNATIONAL CRISES 211**](#international-crises)
 
-> [Other crises 215](#other-crises)
+> [Other crises 218](#other-crises)
 
-[**OBSERVATIONS 223**](#observations)
+[**OBSERVATIONS 226**](#observations)
 
-## THE WORLD
+##  THE WORLD
 
 Nova Terra (HD 85512b) is a habitable exoplanet much like our world,
 which orbits HD 85512 (“Cirrhos,” or the Sun), a K-type star ~36
@@ -239,7 +239,7 @@ like it.**
   largest lake) largely bordering Canausbel but with a Rapusian coast,
   known for caviar and oil production.
 
-<img src="Nova Terra_ A Reference Document/media/image66.jpg"
+<img src="Nova Terra_ A Reference Document/media/image60.jpg"
 style="width:6.5in;height:4.25in" />
 
 **Living Tanks**: A somewhat rare order (*Metallostraca*) of Nova
@@ -354,31 +354,31 @@ handler does remember it. The principal types of Living Tanks are:
 
 The most common species of Living Tanks include:
 
-- Field Tank (*Pertesta ageri*): The designated example Tank of the
+- Field Tank *(Pertesta ageri):* The designated example Tank of the
   Institute, used to visually demonstrate the features of a Living Tank.
   Rounded and compact, but endowed with sloped armour, an accurate
   quick-firing 4 to 5 cm gun and proportionally small treads that belie
   its mobility. They are generally found in northern Skiyia.
 
-- Common Domehead (*Pertesta tholus*): One of the most common Medium
+- Common Domehead *(Pertesta tholus):* One of the most common Medium
   Tank species, distinguished by a central turret with a 7 to 8 cm gun,
   sloped armour and a moderate frame. Commonly found in the great plains
   of the UTP, where they have become heavily associated with the nation
   itself and have been a national symbol since its inception.
 
-- Common Greenback (*Angularis angularis*): A common Medium Tank
+- Common Greenback *(Angularis angularis):* A common Medium Tank
   species, distinguished by a relatively compact frame, a 7 to 8 cm gun
   and a generally trapezoidal hull and turret. Principally found in the
   steppes of Rapusia, Puschinia and northern Canausbel, with the western
   reaches of their territory in eastern Rapusia being areas where the
   Common Greyback, their principal competitor, lives.
 
-- Forest Giant (*Cursoria gigas*): A larger, slower and more placid
+- Forest Giant *(Cursoria gigas):* A larger, slower and more placid
   species of Medium Tank, with a cylindrical turret mounted somewhat
   closer to the front, a smaller but more rapid-fire gun around 4 cm in
   calibre and notably thick armour. Found in the forests of Britannia.
 
-- Common Greyback (*Pinnula grisea*): An impressively moderate species
+- Common Greyback *(Pinnula grisea):* An impressively moderate species
   on all fronts, with a relative lack of sloped armour (instead evolving
   external protrusions that end in armoured skirts resembling a collar
   around the turret), a preference for accurate single shots (captured
@@ -386,7 +386,7 @@ The most common species of Living Tanks include:
   treads. Found in the plains of Rapusia, commonly competing with the
   Common Greenback.
 
-- Mountain Tank (*Cursoria montanophila*): An unusually boxy Medium Tank
+- Mountain Tank *(Cursoria montanophila)*: An unusually boxy Medium Tank
   most common in the foothills of the Rapusian Alps. Marked by great
   mobility but comparatively poor defences and thus generally avoid
   competition with other Tanks.
@@ -436,13 +436,15 @@ species. Despite its significance, it only truly exists as knowledge in
 the minds of Nova Terran that almost never affects their daily lives.
 The few things people are absolutely certain about are that it was real,
 the birthplace of humanity and a multitude of other species, and not
-Nova Terra. People on Nova Terra use “earth” as a general term to talk
-about their own planet or the ground on which they stand, but this is
-relatively universal. The present consensus is that Terra is not our
-world. In fact, “Nova Terra” is itself an Auxurian name for the planet
-used almost universally and is subject to the translation convention
-presented in the Language section, so “Terra” is a translated name that,
-like any other translated name, must be taken with a grain of salt.
+Nova Terra. The rest has been lost to the sands of time or has become
+unverifiable legend. People on Nova Terra use “earth” as a general term
+to talk about their own planet or the ground on which they stand, but
+this is relatively universal. The present consensus is that Terra is not
+our world. In fact, “Nova Terra” is itself an Auxurian name for the
+planet used almost universally and is subject to the translation
+convention presented in the Language section, so “Terra” is a translated
+name that, like any other translated name, must be taken with a grain of
+salt.
 
 **Otters** (*Lutra sapiens*)**:** A sapient species native to Nova
 Terra, somewhat like the otters of our world; playful and egalitarian
@@ -671,64 +673,67 @@ Prince Rudolf of Rapusia (an autocratic, pacifistic federalist) by a
 Skiyian nationalist in March 1914, which Rapusia blamed on the
 Commonwealth before escalating even further with declaration of war of
 Canausbel on Rapusia with the activation of the secret provisions of the
-Smith-Tartokovsky Pact of 1901. Prominently featured bloody trench
+Smith-Tartokovsky Pact of 1901. It prominently featured bloody trench
 warfare and stalemate in the western Canausbelite mountains only
 somewhat remedied by the entry of the UTP on the Allied side in 1917.
 During this time, assumptions about war from the previous century of
 events were shattered, often quite brutally, due to the technological
 advances made in the intervening period (due to conflicts like the
 Skiyo-Rapusian War, the Rapuso-Canausbelite War and the Ataraxian War)
-greatly outpacing the development of tactics. When an armistice was
-reached in 1921 on the Canausbelite Front (unilaterally on the part of
-the Rapusian Emperor, Wilhelm V, who had ambitions for world conquest
-along with enough pragmatism to forestall economic collapse on Rapusia’s
-part caused by the mismanagement of the generals given free rein to
-conduct the war; he seized full control in 1925 and made Rapusia a royal
-dictatorship that lasted until the end of the war) due to conditions of
-chronic shortages, famine and disease, nobody felt the war was over and
-indeed there was much fighting in the intervening period (the Intrawar
-period), especially in Auxur (war with Rapusia, jungle warfare),
-Quaristanicaval (Pangarap gained independence during this time in 1929,
-when much of the increasingly disillusioned military mutinied and built
-their own state; leaving West Quaristanicaval), Konnelia (insurgency
-against Ishani suzerainty) and Monte Bianco (Rapusian efforts to conquer
-the country). When the ceasefire was broken in May 1940 on the
-Canausbelite front, Rapusia successfully blitzed their way to Medyeva,
-taking it in June after a rough 50-day siege and invaded Puschinia in
-1941. However, it overextended itself (the fact that Dai-Koku attacked
-Marya Harbour in December 1941, drawing the UTP back into the war,
-certainly did not help). This eventually led to the liberation of Skiyia
-(1944-1947) over the course of an absolutely brutal meatgrinder of slow,
-creeping trench warfare not too dissimilar from the Canausbelite front
-known as the Thousand Days’ Offensive/Reconquista (1944-1946), the
-liberation of Medyeva (July 1944), an island-hopping campaign across the
-Inanic Ocean (spearheaded by the UTP and supported by Diplomatians) and
-the first usage of atomic weapons in war (over the period of 1944-1947,
-Rapusia was nuked six times, Dai-Koku thrice and Ishanis once); leading
-to the unconditional surrender of the Seven-Nation Army on August 15,
-1947 (in the aftermath of the Providence Memorandum of July 4, 1947,
-which declared that one city of the Seven-Nation Army would be destroyed
-with nuclear weapons per month until an unconditional surrender was
-obtained, which it was the next month without any additional nuclear
-bombings because the Seven-Nation Army was already doomed by that
-point). Over the course of the war, both sides descended into committing
-terrible atrocities for the sake of victory, though the Seven-Nation
-Army would often find a way to surpass the depravity of the Allies even
-to the bitter end; this lent the Allies many great propaganda
-opportunities which they exploited to make much of the world join them.
-Take as examples the genocidal campaign and anti partisan-massacres in
-Western Canausbel and similar anti-partisan massacres without the
-specifically exterminationist intent in Puschinia and Konnelia done by
-Rapusia, Rapusian targeting of civilian areas in the Commonwealth,
-Canausbel and Puschinia with airstrikes intended to dehouse and
-terrorise their populations, Rapusian usage of chemical weapons, human
-experimentation by Dai-Koku, a truly absurd amount of massacres and
-rapes also by Dai-Koku, Puschinian massacres and pillaging (as a form of
-revenge against Rapusia), Allied firebombing of Rapusian, Dai-Kokuese
-and Ishani cities and many other war crimes and horrifying non-war
-crimes. Overall, approximately 140-160 million people were left killed
-by the Great War, with the people permanently disabled potentially
-bringing that number to 210 million in the highest estimates.
+greatly outpacing the development of tactics. For many who enlisted
+(especially Canausbelites), hatred of the enemy and the working class’
+poor material conditions had greater importance than the known misery of
+the war. When an armistice was reached in 1921 on the Canausbelite Front
+(unilaterally on the part of the Rapusian Emperor, Wilhelm V, who had
+ambitions for world conquest along with enough pragmatism to forestall
+economic collapse on Rapusia’s part caused by the mismanagement of the
+generals given free rein to conduct the war; he seized full control in
+1925 and made Rapusia a royal dictatorship that lasted until the end of
+the war) due to conditions of chronic shortages, famine and disease,
+nobody felt the war was over and indeed there was much fighting in the
+intervening period (the Intrawar period), especially in Auxur (war with
+Rapusia, jungle warfare), Quaristanicaval (Pangarap gained independence
+during this time in 1929, when much of the increasingly disillusioned
+military mutinied and built their own state; leaving West
+Quaristanicaval), Konnelia (insurgency against Ishani suzerainty) and
+Monte Bianco (Rapusian efforts to conquer the country). When the
+ceasefire was broken in May 1940 on the Canausbelite front, Rapusia
+successfully blitzed their way to Medyeva, taking it in June after a
+rough 50-day siege and invaded Puschinia in 1941. However, it
+overextended itself (the fact that Dai-Koku attacked Marya Harbour in
+December 1941, drawing the UTP back into the war, certainly did not
+help). This eventually led to the liberation of Skiyia (1944-1947) over
+the course of an absolutely brutal meatgrinder of slow, creeping trench
+warfare not too dissimilar from the Canausbelite front known as the
+Thousand Days’ Offensive/Reconquista (1944-1946), the liberation of
+Medyeva (July 1944), an island-hopping campaign across the Inanic Ocean
+(spearheaded by the UTP and supported by Diplomatians) and the first
+usage of atomic weapons in war (over the period of 1944-1947, Rapusia
+was nuked six times, Dai-Koku thrice and Ishanis once); leading to the
+unconditional surrender of the Seven-Nation Army on August 15, 1947 (in
+the aftermath of the Providence Memorandum of July 4, 1947, which
+declared that one city of the Seven-Nation Army would be destroyed with
+nuclear weapons per month until an unconditional surrender was obtained,
+which it was the next month without any additional nuclear bombings
+because the Seven-Nation Army was already doomed by that point). Over
+the course of the war, both sides descended into committing terrible
+atrocities for the sake of victory, though the Seven-Nation Army would
+often find a way to surpass the depravity of the Allies even to the
+bitter end; this lent the Allies many great propaganda opportunities
+which they exploited to make much of the world join them. Take as
+examples the genocidal campaign and anti partisan-massacres in Western
+Canausbel and similar anti-partisan massacres without the specifically
+exterminationist intent in Puschinia and Konnelia done by Rapusia,
+Rapusian targeting of civilian areas in the Commonwealth, Canausbel and
+Puschinia with airstrikes intended to dehouse and terrorise their
+populations, Rapusian usage of chemical weapons, human experimentation
+by Dai-Koku, a truly absurd amount of massacres and rapes also by
+Dai-Koku, Puschinian massacres and pillaging (as a form of revenge
+against Rapusia), Allied firebombing of Rapusian, Dai-Kokuese and Ishani
+cities and many other war crimes and horrifying non-war crimes. Overall,
+approximately 140-160 million people were left killed by the Great War,
+with the people permanently disabled potentially bringing that number to
+210 million in the highest estimates.
 
 **Note on history:** Nova Terra’s history has been defined by interstate
 competition of every kind. There has probably never been a single year
@@ -811,6 +816,11 @@ with them.</th>
 knowledge begins to be lost.</th>
 </tr>
 <tr>
+<th>~220 BNE</th>
+<th>The first records of the taming of Living Tanks in Auxur are
+carbon-dated to this period.</th>
+</tr>
+<tr>
 <th>~190 BNE</th>
 <th>Atlantean sailors spot the majestic Mt. Voun; they begin to
 associate their traditions of nature spirits with that mountain,
@@ -821,14 +831,36 @@ creating Vounism.</th>
 <th>The Auxurian Empire is proclaimed by King-Emperor Auxur.</th>
 </tr>
 <tr>
+<th>145 BNE</th>
+<th>The first base-isolated building, the City Hall of the now-ruined
+city of Cabril in Mostavia, is constructed.</th>
+</tr>
+<tr>
+<th>~150 BNE</th>
+<th>The Aurelian Walls, the then-most magnificent of their kind, are
+constructed to protect Tzantium.</th>
+</tr>
+<tr>
 <th>~140 BNE</th>
 <th>The first records of an Auxurian police force known simply as the
-City Watch of Tzantium are dated here.</th>
+City Watch of Tzantium are dated here; they patrolled the walls around
+the city and the city itself at nighttime.</th>
+</tr>
+<tr>
+<th>136 BNE</th>
+<th>Auxurian forces burn down the Library of Imona, one of the largest
+remaining repositories of knowledge and texts from Old Terra; the
+survivors flee to what eventually become the Free Cities.</th>
 </tr>
 <tr>
 <th>121 BNE</th>
 <th>The first Handlers’ School is founded in Tzantium to train
 Tank-handlers.</th>
+</tr>
+<tr>
+<th>~120 BNE</th>
+<th>Handgonnes and arquebuses become the predominant weapons of the
+Ishani and Auxurian Empires.</th>
 </tr>
 <tr>
 <th>100 BNE</th>
@@ -849,7 +881,14 @@ over the Aurean Empire at the Battle of Zela.</th>
 <tr>
 <th>51 BNE</th>
 <th>The Three Kingdoms period ends in Ishanis as Lin overcomes Wei and
-Shan and unifies Ishanis.</th>
+Shan and unifies Ishanis, spreading to other nations from there.</th>
+</tr>
+<tr>
+<th>48 BNE</th>
+<th>The Library of Tzantium is constructed to house Auxur’s remaining
+knowledge from Terra, such as the formulas of classical physics,
+mathematics and science, the recipe for concrete and the value of pi to
+100 decimal places.</th>
 </tr>
 <tr>
 <th>46 BNE</th>
@@ -859,8 +898,12 @@ Alexandria.</th>
 <tr>
 <th>31 BNE</th>
 <th>The Lin Dynasty collapses due to its aggressive centralisation
-efforts, leading to another period of warring petty states, the Spring
-and Autumn period.</th>
+efforts and political repressiveness, leading to another period of
+warring petty states, the Spring and Autumn period.</th>
+</tr>
+<tr>
+<th>~10 BNE</th>
+<th>The Classic of Poetry is compiled in Ishanis.</th>
 </tr>
 <tr>
 <th rowspan="2">1 BNE</th>
@@ -878,8 +921,9 @@ held to be born into Living Tanks.</th>
 </tr>
 <tr>
 <th>156</th>
-<th>The first recorded use of Atlantean Fire, a fire-starting agent used
-in naval combat; it may be a petroleum derivative.</th>
+<th>The Battle of Rushina is the first recorded use of Atlantean Fire, a
+fire-starting agent used in naval combat; it may be a petroleum
+derivative.</th>
 </tr>
 <tr>
 <th>204</th>
@@ -899,7 +943,8 @@ Auxurian Peace.</th>
 </tr>
 <tr>
 <th>Idrisia (modern Androsia), an Atlantean colony, gains independence,
-then collapses.</th>
+then collapses into petty kingdoms that will not reunify until much
+later.</th>
 </tr>
 <tr>
 <th>454</th>
@@ -972,7 +1017,8 @@ Tankists call this the Second Coming.</th>
 </tr>
 <tr>
 <th>798</th>
-<th>Sack of Tzantium by the Quaristanicavali foederati.</th>
+<th>Tzantium is sacked by the Quaristanicavali foederati, who bypass the
+Aurelian Wall.</th>
 </tr>
 <tr>
 <th>~800</th>
@@ -1053,7 +1099,7 @@ Otter lands, confining the Otters to Otterburg.</th>
 </tr>
 <tr>
 <th>1150</th>
-<th>La Sorbonne is founded as a college of the High Temple of
+<th>La Sorbonne is founded as a college of the High Tenple of
 Notre-Tanc.</th>
 </tr>
 <tr>
@@ -1080,6 +1126,10 @@ Empire).</th>
 <th>1303</th>
 <th>Canausbel conquers northern Ataraxia with the final defeat of the
 native forces at On Badabra, ending the 34th Dynasty.</th>
+</tr>
+<tr>
+<th>1328</th>
+<th>Notre-Tanc is completed.</th>
 </tr>
 <tr>
 <th>1345</th>
@@ -1131,12 +1181,33 @@ Libra.</th>
 novel for future Ishani monarchs.</th>
 </tr>
 <tr>
+<th>1455</th>
+<th>The Britannian Civil War between the House of Strumond and House of
+Kerry after King Edward IV dies without an heir.</th>
+</tr>
+<tr>
 <th>1458</th>
 <th><em>The Romance of the Warring Kingdoms</em> is completed.</th>
 </tr>
 <tr>
+<th>1476</th>
+<th>Timos reunifies Idrisia, renaming itself Androsia.</th>
+</tr>
+<tr>
+<th>1485</th>
+<th>The Britannian Civil War ends with a victory for the House of
+Strumond.</th>
+</tr>
+<tr>
 <th>1491</th>
 <th>Canausbel is unified under the Ivanoff dynasty.</th>
+</tr>
+<tr>
+<th>1494</th>
+<th><em>Summa de arithmetica,</em> a math textbook, describes
+double-entry accounting, a convention of Monte Biancan accountants of
+the time; this textbook’s success leads to the propagation of the
+technique to accountants around the world.</th>
 </tr>
 <tr>
 <th>1495</th>
@@ -1160,17 +1231,28 @@ repulsed at Salamia in 1515.</th>
 </tr>
 <tr>
 <th>1519</th>
-<th>Jean de Montmartre founds Reformed Tankism.</th>
+<th>Jean de Montmartre founds Reformed Tankism, establishing
+Montmartrism through the publishing of the Articles of Faith.</th>
 </tr>
 <tr>
 <th>1526</th>
-<th>Monte Bianco becomes an elective monarchy as a compromise, ending
-the Monte Biancan War.</th>
+<th>Monte Bianco becomes an elective monarchy as a compromise between
+the feuding noble families, ending the Monte Biancan War.</th>
 </tr>
 <tr>
 <th>1534</th>
 <th>The Thanksgiving Schism splits off the Episcopal temple over the
 used of leavened bread in the Rite of Thanksgiving.</th>
+</tr>
+<tr>
+<th>1540</th>
+<th>The Society of the Tank, or the Tancuit Order, is founded to promote
+Orthodox Tankism.</th>
+</tr>
+<tr>
+<th>1558</th>
+<th>Elizabeth II begins a reign of relative peace after the chaos of the
+Britannian Civil War.</th>
 </tr>
 <tr>
 <th>1564</th>
@@ -1179,7 +1261,8 @@ used of leavened bread in the Rite of Thanksgiving.</th>
 <tr>
 <th>1572</th>
 <th>A large population of Reformed Skiyians escapes to the neighbouring
-Commonwealth on the eve of the massacre of Cristofero.</th>
+Commonwealth on the eve of the massacre of Cristofero, which sees much
+of the Reformed population slaughtered.</th>
 </tr>
 <tr>
 <th>1574</th>
@@ -1212,6 +1295,11 @@ famous pieces that earn him renown as the greatest playwright of the
 Britannian language.</th>
 </tr>
 <tr>
+<th>1599</th>
+<th>The first opera, <em>Achilles,</em> is created; it has since been
+lost.</th>
+</tr>
+<tr>
 <th>1597</th>
 <th>Mt. Voun erupts, ejecting trillions of cubic metres of volcanic ash;
 in conjunction with other massive eruptions around the same time, it may
@@ -1234,6 +1322,11 @@ roughly ~3.6° C in what becomes known as the Little Ice Age.</th>
 <th>The Treaty of Porte-de-Galles creates the Commonwealth.</th>
 </tr>
 <tr>
+<th>1605</th>
+<th>The first practical repeating rifle, the Kriman repeater, enters
+service with Puschinian forces.</th>
+</tr>
+<tr>
 <th rowspan="2">1608</th>
 <th>The first of the eight Kannan Wars begins as King Aran of Puschinia
 attacks Kannan.</th>
@@ -1243,7 +1336,7 @@ attacks Kannan.</th>
 </tr>
 <tr>
 <th rowspan="2">1616</th>
-<th>Robert I dies, and Edward V succeeds him.</th>
+<th>Robert I dies; Edward VI succeeds him.</th>
 </tr>
 <tr>
 <th>The Eureka Revolt against the aristocratic federation of
@@ -1251,13 +1344,13 @@ Diplomatians is quashed.</th>
 </tr>
 <tr>
 <th>1636</th>
-<th>Edward V attempts to levy new taxes to “build a navy” but is blocked
-by Parliament, further dividing the royalists from the
+<th>Edward VI attempts to levy new taxes to “build a navy” but is
+blocked by Parliament, further dividing the royalists from the
 parliamentarians.</th>
 </tr>
 <tr>
 <th>1640</th>
-<th>Parliament launches a revolt against the absolutist Edward V,
+<th>Parliament launches a revolt against the absolutist Edward VI,
 beginning the Commonwealth Civil War.</th>
 </tr>
 <tr>
@@ -1267,8 +1360,9 @@ defeat at Lacor.</th>
 </tr>
 <tr>
 <th>1649</th>
-<th>Edward V is captured and executed; the Stratocracy begins as the
-Commonwealth continues to exist without a monarchy.</th>
+<th>Edward VI is captured and executed; the Stratocracy begins as the
+Commonwealth continues to exist without a monarchy; James I succeeds him
+in exile.</th>
 </tr>
 <tr>
 <th>1653</th>
@@ -1284,10 +1378,6 @@ public office.</th>
 <th>1655</th>
 <th>Joseph Brant, dictator of the Stratocracy, bans the celebration of
 Tankmas.</th>
-</tr>
-<tr>
-<th>1657</th>
-<th>James I’s reign begins in exile.</th>
 </tr>
 <tr>
 <th>1658</th>
@@ -1316,8 +1406,18 @@ adjustments.</th>
 <th>James I helps put out fires during the Great Fire of Lundburgh.</th>
 </tr>
 <tr>
+<th>1683</th>
+<th>The Commonwealth conquers Atlantis, which by then has declined
+severely.</th>
+</tr>
+<tr>
 <th>1684</th>
 <th>James I dies, and Robert II succeeds him.</th>
+</tr>
+<tr>
+<th>1685</th>
+<th>Astronomer Edmund Beryl predicts that the comet that he named which
+appeared this year will return in 1781; he is proven right.</th>
 </tr>
 <tr>
 <th>1687</th>
@@ -1340,6 +1440,11 @@ Laws ban the practice of Montagnard Orthodoxy.</th>
 <tr>
 <th>1696</th>
 <th>Rapusia occupies the Free Cities.</th>
+</tr>
+<tr>
+<th>1697</th>
+<th>The first modern central bank, the Bank of the Commonwealth, is
+founded.</th>
 </tr>
 <tr>
 <th>1698</th>
@@ -1379,6 +1484,12 @@ Bianco, separating them for the final time.</th>
 <th>The legendary Commonwealth corsair Jack Blackeye dies in his final
 stand against the Skiyian Navy off Isla Carlos, ending the Golden Age of
 Piracy.</th>
+</tr>
+<tr>
+<th>1719</th>
+<th>The office of Prime Minister of the Commonwealth is established
+<em>de facto</em> by the appointment of its first holder, Alexander
+Rawson, to the office of Lord Chancellor.</th>
 </tr>
 <tr>
 <th>1720</th>
@@ -1573,6 +1684,10 @@ with the self-coup of 19 January.</th>
 of Revolutionary Canausbel.</th>
 </tr>
 <tr>
+<th>1807</th>
+<th>The Commonwealth begins its anti-slavery patrols.</th>
+</tr>
+<tr>
 <th rowspan="2">1812</th>
 <th>The Tariff War (Fourth Britanno-Rapusian War) between Rapusia and
 the Commonwealth begins over Rapusia impressing ships and crew bound for
@@ -1596,8 +1711,12 @@ Coast.</th>
 Canausbel to the negotiating table.</th>
 </tr>
 <tr>
-<th rowspan="2">1815</th>
+<th rowspan="3">1815</th>
 <th>The Tariff War ends with the Peace of Gandrick.</th>
+</tr>
+<tr>
+<th>The UTP intervenes against the corsairs of Cavalistan, humiliating
+them and Columban powers.</th>
 </tr>
 <tr>
 <th>The Canausbelite monarchy of the Ivanoffs is restored as a
@@ -1701,6 +1820,11 @@ Western independence fades from memory.</th>
 <th><em>Centrale</em> magazine is first published.</th>
 </tr>
 <tr>
+<th>1857</th>
+<th>The first inexpensive process for producing steel from pig iron, the
+Timsham process, is invented by Charles Timsham.</th>
+</tr>
+<tr>
 <th>1859</th>
 <th>Canausbel commissions the first ironclad warship, the
 <em>Gnevny;</em> in response to this development, the Commonwealth
@@ -1730,8 +1854,12 @@ still recognise the Emperor in Kotoshi as sovereign.</th>
 <th>The Diplomatian Revolution leads to constitutional monarchy.</th>
 </tr>
 <tr>
-<th>1865</th>
+<th rowspan="2">1865</th>
 <th>The Quaristanicaval War of Independence begins.</th>
+</tr>
+<tr>
+<th>The modern open-hearth method for steel production is developed by
+Carl Wilhelm Hoffman.</th>
 </tr>
 <tr>
 <th>1866</th>
@@ -1932,6 +2060,15 @@ previous laws.</th>
 <th><em>The Thomas Mercure Mysteries</em> begin.</th>
 </tr>
 <tr>
+<th>1892</th>
+<th>General Industry is founded.</th>
+</tr>
+<tr>
+<th>1893</th>
+<th>The International Cybernetics Company is founded as the
+International Machinery Company.</th>
+</tr>
+<tr>
 <th>1894</th>
 <th>The first electric car, the Meyer Elektrowagen, enters production in
 Rapusia.</th>
@@ -1947,7 +2084,8 @@ Dai-Koku gains Choron and Nanto from Ishanis.</th>
 </tr>
 <tr>
 <th>1896</th>
-<th>The Augusta Conference fixes the Lundburgh meridian.</th>
+<th>The Augusta Conference fixes the Lundburgh meridian for most
+nations.</th>
 </tr>
 <tr>
 <th>1897</th>
@@ -2006,8 +2144,13 @@ democracy.</th>
 Ataraxian War.</th>
 </tr>
 <tr>
-<th>1905</th>
+<th rowspan="2">1905</th>
 <th>Ishanis abolishes its imperial examinations.</th>
+</tr>
+<tr>
+<th>The <em>de facto</em> oil monopoly of Martel Oil in the UTP is ruled
+to be anticompetitive; it is broken up into several smaller companies
+that continue to be major oil companies.</th>
 </tr>
 <tr>
 <th rowspan="2">1906</th>
@@ -2026,16 +2169,19 @@ all the Great Powers except for Puschinia and Dai-Koku.</th>
 </tr>
 <tr>
 <th rowspan="3">1908</th>
-<th>General relativity is (re)discovered.</th>
+<th>General relativity is (re)discovered by Martin Dessau.</th>
 </tr>
 <tr>
-<th>The UTP nationalises all railways east of the Silverside Mountains
-under the SNCT.</th>
+<th>The first widespread car, the Lafrenaie Model A, enters production;
+it is produced through an assembly line that is popularised through its
+success. The industrialist Martin Lafrenaie as a result amasses a great
+fortune, which he later uses to promote anti-Rapusianism during the
+Intrawar period.</th>
 </tr>
 <tr>
-<th>In the Commonwealth, the House of Lords blocks a budget; this leads
-to public outcry that ends with monarchical intervention in favour of
-the Commons.</th>
+<th>In the Commonwealth, the House of Lords blocks the Liberal People’s
+Budget; this leads to public outcry that ends with monarchical
+intervention in favour of the Commons.</th>
 </tr>
 <tr>
 <th rowspan="4">1909</th>
@@ -2057,9 +2203,13 @@ seize even more power in the moribund empire; the National Army of the
 National Party, however, manages to defeat them.</th>
 </tr>
 <tr>
-<th rowspan="2">1910</th>
+<th rowspan="3">1910</th>
 <th>New Skiyia’s Legislative Council becomes an elected body. In the
 first elections, the reformist alliance gains a majority of seats.</th>
+</tr>
+<tr>
+<th>General Industry founds its automotive division, General
+Mechanics.</th>
 </tr>
 <tr>
 <th>The Royal Mech Regiment, the first mech unit, is established as the
@@ -2067,7 +2217,8 @@ Mech Corps of the Tank Corps.</th>
 </tr>
 <tr>
 <th rowspan="2">1911</th>
-<th>The Qurkian republic is; Cavalistan gains independence.</th>
+<th>The Qurkian republic is established as the Qurkian monarchy is
+overthrown; Cavalistan gains independence.</th>
 </tr>
 <tr>
 <th>The Commonwealth institutes a system of National Insurance.</th>
@@ -2208,8 +2359,8 @@ total war of the Great War; parts of Canausbel remain occupied by
 Rapusia while the UTP withdraws from the conflict.</th>
 </tr>
 <tr>
-<th>The first case of the red rot is reported in the United Tank
-Provinces.</th>
+<th>Despite efforts at quarantine, the first case of the red rot from
+the Great Plague is reported in the United Tank Provinces.</th>
 </tr>
 <tr>
 <th>Hyperinflation in Rapusia and Canausbel continues to reach new
@@ -2223,8 +2374,13 @@ heights.</th>
 <th>Nikolai IV’s reign begins in Puschinia.</th>
 </tr>
 <tr>
-<th>1923</th>
-<th>The Scramble for Terra Antipolaris begins.</th>
+<th rowspan="2">1923</th>
+<th>The Scramble for Terra Antipolaris begins, with West Quaristanicaval
+being the first to establish a permanent base on the continent.</th>
+</tr>
+<tr>
+<th>The Commonwealth begins the construction of early warning acoustic
+mirrors.</th>
 </tr>
 <tr>
 <th>1924</th>
@@ -2234,8 +2390,9 @@ fifty years.</th>
 </tr>
 <tr>
 <th rowspan="3">1925</th>
-<th>Wilhelm V exposes the Generals’ Plot and uses it to seize full
-power.</th>
+<th>Wilhelm V exposes the Generals’ Plot (which had already made Rapusia
+a <em>de facto</em> military dictatorship) and uses it to seize full
+power from the generals.</th>
 </tr>
 <tr>
 <th>Charles Woren discovers the first natural antibiotic effective
@@ -2267,6 +2424,10 @@ unknown animal.</th>
 <th>1929</th>
 <th>Pangarap secedes from Quaristanicaval, led by rebellious indigenist
 units of the military.</th>
+</tr>
+<tr>
+<th>1930</th>
+<th>The Moon moves into its perigee.</th>
 </tr>
 <tr>
 <th rowspan="2">1931</th>
@@ -2305,7 +2466,7 @@ the UTP.</th>
 </tr>
 <tr>
 <th>Rapusia establishes the <em>Luftwaffe</em>, absorbing much of the
-<em>Luftstreitkräfte</em>.</th>
+Army <em>Luftstreitkräfte</em>.</th>
 </tr>
 <tr>
 <th>Rapusia begins probing Monte Bianco’s defenses for weaknesses,
@@ -2335,16 +2496,21 @@ looking to make pesticides.</th>
 released in the UTP.</th>
 </tr>
 <tr>
-<th rowspan="2">1938</th>
+<th rowspan="3">1938</th>
 <th>The UTP adopts the 40-hour workweek.</th>
 </tr>
 <tr>
-<th>Famine in Ishanis.</th>
+<th>All railways east of the Silverside Mountains are nationalised under
+the SNCT.</th>
+</tr>
+<tr>
+<th>Ishanis experiences yet another famine due to an unusually harsh
+winter.</th>
 </tr>
 <tr>
 <th rowspan="3">1939</th>
-<th>The Tankian crime boss Mick Thomas is arrested in San Lucas,
-Sierrana.</th>
+<th>The infamous Tankian crime boss Mick Thomas is arrested in San
+Lucas, Sierrana.</th>
 </tr>
 <tr>
 <th>The Pangarapese War of Independence ends with Pangarap gaining
@@ -2392,7 +2558,7 @@ rational country?!”</th>
 <th>The largest battleship (weighing almost 73,000t and armed with
 twelve 18-inch guns) in Nova Terran history, the Dai-Kokuese
 <em>Wakoku</em>, is commissioned. It spends much of its service sitting
-around in port.</th>
+around in port, waiting for a decisive battle.</th>
 </tr>
 <tr>
 <th rowspan="4">1941</th>
@@ -2425,7 +2591,7 @@ begins as Rapusia attempts to reach a major highway between Puschinia
 and Canausbel.</th>
 </tr>
 <tr>
-<th rowspan="5">1943</th>
+<th rowspan="6">1943</th>
 <th>The Battle of Polikov ends in a joint Canausbelite-Puschinian
 victory; Field Marshal Jozef Schumann is the first Rapusian Field
 Marshal to ever surrender to the enemy.</th>
@@ -2436,8 +2602,12 @@ Sanviento in Sierrana; the device, code-named Victory, is based on
 stolen Rapusian blueprints.</th>
 </tr>
 <tr>
-<th>Rapusia begins bombarding Lundburgh with early cruise/ballistic
+<th>Rapusia begins bombarding Lundburgh with early cruise and ballistic
 missiles such as V1 and V2.</th>
+</tr>
+<tr>
+<th>With the defeats of the Great War, the already frail Yukihito begins
+to develop recurring mental illnesses.</th>
 </tr>
 <tr>
 <th>A famine in Sharisam kills nearly three million in the midst of the
@@ -2462,8 +2632,8 @@ coast, Operation Suzerain; the Skiyians call it the
 this point<em>.</em></th>
 </tr>
 <tr>
-<th>July: Medyeva is liberated from Rapusian occupation; the 10th Motor
-Rifle Division gains its Guards designation for its valourous
+<th>July 30: Medyeva is liberated from Rapusian occupation; the 10th
+Motor Rifle Division gains its Guards designation for its valourous
 deeds.</th>
 </tr>
 <tr>
@@ -2486,13 +2656,17 @@ UTP.</th>
 Iliescu’s fiscal irresponsibility.</th>
 </tr>
 <tr>
-<th rowspan="3">1945</th>
+<th rowspan="4">1945</th>
 <th>Maurice Carnot dies; Louis Marchand, his Vice-President, becomes
 President.</th>
 </tr>
 <tr>
 <th>CWP officially becomes Bourquist; the 16th Amendment is
 ratified.</th>
+</tr>
+<tr>
+<th>Yukihito is declared unable to reign as he becomes blind and
+clinically insane; his son, Norihito, is appointed regent.</th>
 </tr>
 <tr>
 <th>Rapusia begins to have a severe famine from similar causes to that
@@ -2520,7 +2694,7 @@ expends 5% of Rapusia’s remaining ammunition reserves and causes a
 collapse in Rapusian morale.</th>
 </tr>
 <tr>
-<th>April: The <em>Wakoku</em> is sunk by a massed attack of Tankian
+<th>April 7: The <em>Wakoku</em> is sunk by a massed attack of Tankian
 carrier-based dive and torpedo bombers of the Allied Combined Task
 Force.</th>
 </tr>
@@ -2529,7 +2703,7 @@ Force.</th>
 destruction of one enemy city a month in nuclear fire.</th>
 </tr>
 <tr>
-<th>August: UTP tests the first hydrogen bomb.</th>
+<th>August 9: UTP tests the first hydrogen bomb.</th>
 </tr>
 <tr>
 <th>August 15: The unconditional surrender of the Seven-Nation Army is
@@ -2549,7 +2723,7 @@ primacy in postwar Rapusia; the SDPR is content to do nothing in order
 to “let the contradictions of capitalism play out.”.</th>
 </tr>
 <tr>
-<th rowspan="10">1948</th>
+<th rowspan="11">1948</th>
 <th>January: The UNITY coalition is formed after a hung parliament in
 the Commonwealth, immediately pursuing the nationalisation of the
 railways and healthcare.</th>
@@ -2586,6 +2760,10 @@ the Cold War.</th>
 Noble Path launches an insurgency in response.</th>
 </tr>
 <tr>
+<th>The first radiocarbon decay experiments are conducted, allowing for
+benchmark results for further dating of objects.</th>
+</tr>
+<tr>
 <th>HMS <em>Onager</em> is refitted to become the first aircraft carrier
 with an angled flight deck.</th>
 </tr>
@@ -2599,8 +2777,12 @@ earthquake-stricken New Skiyian town of Puebla.</th>
 <th>Louis Marchand is re-elected, much to his confusion.</th>
 </tr>
 <tr>
-<th rowspan="9">1949</th>
+<th rowspan="10">1949</th>
 <th>Canausbel tests its first nuclear bomb.</th>
+</tr>
+<tr>
+<th>The Universal Declaration of Human Dignity is adopted by the
+Community of Nations, despite Canausbelite objections.</th>
 </tr>
 <tr>
 <th>The Commonwealth begins taking orders for the first jet airliner,
@@ -2632,11 +2814,16 @@ formally declares war on Konnelia.</th>
 frontier.</th>
 </tr>
 <tr>
-<th rowspan="7">1950</th>
+<th rowspan="8">1950</th>
 <th>The FNA is founded with the Treaty of San Lucas.</th>
 </tr>
 <tr>
 <th>The Trarori-Jesusland War begins.</th>
+</tr>
+<tr>
+<th>The Sisters of Charity are founded to provide for the “poorest of
+the poor” in the cities of Timernond by (later Saint) Mother
+Adelaide.</th>
 </tr>
 <tr>
 <th>The social-democratic government under Ernst von Brüning collapses;
@@ -2686,10 +2873,11 @@ hyperinflation.</th>
 </tr>
 <tr>
 <th rowspan="9">1952</th>
-<th>The Taunfurt Pact is signed.</th>
+<th>The Taunfurt Pact is signed, establishing the Taunfurt Treaty
+Organisation and the Zollverein.</th>
 </tr>
 <tr>
-<th>Norihito becomes Emperor of Dai-Koku.</th>
+<th>Emperor Yukihito dies; Norihito succeeds him.</th>
 </tr>
 <tr>
 <th>A coup in Central Hydra overthrows the centre-left elected
@@ -2716,7 +2904,7 @@ a halt; public opinion of trade unionism sours.</th>
 Nationalists lose, ending the Third Party System.</th>
 </tr>
 <tr>
-<th rowspan="10">1953</th>
+<th rowspan="11">1953</th>
 <th>Duranceau takes office.</th>
 </tr>
 <tr>
@@ -2724,12 +2912,15 @@ Nationalists lose, ending the Third Party System.</th>
 activity and introducing the right to work.</th>
 </tr>
 <tr>
-<th>Rafaristan Affair: the UTP kidnaps Iravi, leading to the Rafaristan
-War later that year.</th>
+<th>Rafaristan Affair: the UTP kidnaps Mohammed Iravi, leading to the
+Rafaristan War later that year.</th>
 </tr>
 <tr>
 <th>Canausbel introduces the world’s first ICBM, the R-6 <em>Kopyo</em>;
 other powers introduce their own over the course of the years.</th>
+</tr>
+<tr>
+<th>Beryl’s Comet is sighted once again.</th>
 </tr>
 <tr>
 <th>A mushroom cloud is seen off the Stormy Sea coast; Rapusia becomes
@@ -2947,7 +3138,9 @@ Inanic Ocean.</th>
 with extreme prejudice.</th>
 </tr>
 <tr>
-<th>The Montvetari Papers are leaked in Monte Bianco.</th>
+<th>The Montvetari Papers are leaked in Monte Bianco, exposing Liberal
+ties to organised crime and allowing for a conservative landslide in the
+elections later that year.</th>
 </tr>
 <tr>
 <th>Auxur allegedly tests its first nuclear bomb in international
@@ -3043,7 +3236,7 @@ with artillery.</th>
 <th>Hiroshi Kaga becomes Prime Minister of Dai-Koku.</th>
 </tr>
 <tr>
-<th>Famine in Ishanis, escalating the Ishani crisis.</th>
+<th>There is a famine in Ishanis, escalating the Ishani crisis.</th>
 </tr>
 <tr>
 <th>The Auxurian Crisis begins in December.</th>
@@ -3219,7 +3412,8 @@ latter government promises reform.</th>
 <th>Rapusia liberates Androsia with the Two-Day War.</th>
 </tr>
 <tr>
-<th>A Terran spaceship is excavated in Rapusia.</th>
+<th>A Terran spaceship is excavated in Rapusia, leading to the discovery
+of a rainbow flag that becomes the symbol of the gay community.</th>
 </tr>
 <tr>
 <th>The protests of 1968 bring attention to neglected social issues such
@@ -3397,7 +3591,7 @@ government, supported by the market-liberal Liberty Foundation; it is
 suppressed with Commonwealth assistance, however.</th>
 </tr>
 <tr>
-<th rowspan="4">1981</th>
+<th rowspan="5">1981</th>
 <th>The Bloody Sunday massacre takes place in Cartegenia; anti-military
 and pro-Ustayaris System protestors are massacred by military
 police.</th>
@@ -3405,6 +3599,12 @@ police.</th>
 <tr>
 <th>The Dai-Kokuese property bubble bursts, leading to further economic
 downturn in East Antares.</th>
+</tr>
+<tr>
+<th>Massive protests over Dai-Kokuese influence erupt in Kannan as the
+country experiences the effects of the Dai-Kokuese property bubble; the
+situation deteriorates as the Spear bombs Dai-Kokuese company
+headquarters in St-Magdalen.</th>
 </tr>
 <tr>
 <th>Bryson Aeltia dies of old age.</th>
@@ -3507,6 +3707,11 @@ are lifted.</th>
 granted independence.</th>
 </tr>
 <tr>
+<th>1999</th>
+<th>An unusually large meteor shower hits the northern regions of Nova
+Terra.</th>
+</tr>
+<tr>
 <th>2000</th>
 <th>The GNS system is fully opened to the civilian market with the
 disablement of Selective Availability.</th>
@@ -3540,57 +3745,61 @@ Faith of Humanity. To Tankists, humanity seemingly appeared one day in
 creation; the Septalibri remains unclear on this. A central concept is
 the concept of holy *Struggle*, a spiritual (and in some cases, physical
 and military) war against one’s own worst desires and the challenges of
-life. The worst sin is the *Sin of Silence*, failing to act or even
-speak out against evil. Salvation requires genuine acceptance of the
-Great Tank and real efforts at penance, even if one does not believe
-that outright redemption is possible. The mere act of trying, as
-exemplified in the Parable of Sisyph (about a man condemned to push a
-rock up a hill repeatedly as punishment for an unknown crime), makes it
-meaningful to Tankists, and the Great Tank does not personally eradicate
-sin because goodness chosen of free will is more meaningful. Saints are
-examples of Tankist faith and are patrons of various concepts, revered
-in Orthodoxy and Episcopalianism on their feast days. The *Holy
-Septalibri* (comprising five books of the Trakts and two of the Obrakh)
-is the foundational scripture, with the Trakts compiling the history and
-parables and the Obrakh encompassing the more esoteric matters like
-eschatology. They were written in the 9th century by some Monte Biancan
-monks, compiling legends, selective interpretations of history, oral
-history, customs and other traditions into a series of books for future
-reference. In order, the unambiguously canonical books are Originis,
-Paradisus, Corruptio, Renascentia, Chronicles, Prayers and Revelation;
-however, many traditions have separate, apocryphal books. The *Tank’s
-Prayer* is broadly universal across denominations, though many
-translations from the Septalibri’s original Auxurian exist. Tankism
-generally accepts the inevitability of being unable to comprehend the
-reality of the divine even when it remains seemingly contradictory
-(though with deliberation, debate and meditation the faithful may come
-close). *Mass* (*Service* in Reformed denominations) is the principal
-religious ceremony, held every Sunday (in commemoration of the creation
-of the world, which was on a Sunday) in a temple or chapel, with the
-centrepiece being the rite of the Thanksgiving (commemorating the Great
-Tank letting Tankists become better), though there exist many other
-rites for humans from baptism to marriage to the Last Anointment and
-funerals (traditionally held on a pyre, though nowadays only an object
-associated with the deceased is burned due to urbanisation). Priests are
-the principal religious leaders one may see in daily life, maintaining
-their temples and delivering sermons, with High Priests doing the same
-for the High Temples that oversee many temples in a diocese in
-non-presbyterian denominations. The holiest site of Tankism is the
-Temple of the Descendance, located in Auxur at the traditional site of
-the first meeting of a human (Josiah) with a Holy (the First, Alvar) as
-described in Renescentia; it is a major destination for pilgrims as the
-first of the Holy Stations. Living Tanks have their own rites similar to
-those for humans for similar situations, including funerals. The
-*Anti-Tank* is what remains of the primordial chaos before the creation
-of the universe and is thus the manifestation of every sin, constantly
-tempting all to give up against the cruelty of the world and accept the
-natural decline of things. To Tankists, Terra was an earthly paradise
-separate from Heaven (the realm of divinity) that the Great Tank
-constructed over seven days, which was lost with the first murder
-(caused and abetted by the *Anti-Tank*’s corruption of humanity) and the
-banishment of humanity to Nova Terra as punishment for not only the
-murder but also letting it happen in the name of peace and not enraging
-the Great Tank.
+life. Many of Nova Terra’s Tankist religious wars have been termed
+Struggles, though viewing it as principally a military thing is
+generally seen as heretical. The worst sin is the *Sin of Silence*,
+failing to act or even speak out against evil. Salvation requires
+genuine acceptance of the Great Tank and real efforts at penance, even
+if one does not believe that outright redemption is possible. The mere
+act of trying, as exemplified in the Parable of Sisyph (about a man
+condemned to push a rock up a hill repeatedly as punishment for an
+unknown crime), makes it meaningful to Tankists, and the Great Tank does
+not personally eradicate sin because goodness chosen of free will is
+more meaningful. Saints are examples of Tankist faith and are patrons of
+various concepts, revered in Orthodoxy and Episcopalianism on their
+feast days. The *Holy Septalibri* (comprising five books of the Trakts
+and two of the Obrakh) is the foundational scripture, with the Trakts
+compiling the history and parables and the Obrakh encompassing the more
+esoteric matters like eschatology. They were written in the 9th century
+by some Monte Biancan monks, compiling legends, selective
+interpretations of history, oral history, customs and other traditions
+into a series of books for future reference. In order, the unambiguously
+canonical books are Originis, Paradisus, Corruptio, Renascentia,
+Chronicles, Prayers and Revelation; however, many traditions have
+separate, apocryphal books. The *Tank’s Prayer* is broadly universal
+across denominations, though many translations from the Septalibri’s
+original Auxurian exist. Tankism generally accepts the inevitability of
+being unable to comprehend the reality of the divine even when it
+remains seemingly contradictory (though with deliberation, debate and
+meditation the faithful may come close). *Mass* (*Service* in Reformed
+denominations) is the principal religious ceremony, held every Sunday
+(in commemoration of the creation of the world, which was on a Sunday)
+in a temple or chapel, with the centrepiece being the rite of the
+Thanksgiving (commemorating the Great Tank letting Tankists become
+better), though there exist many other rites for humans from baptism to
+marriage to the Last Anointment and funerals (traditionally held on a
+pyre, though nowadays only an object associated with the deceased is
+burned due to urbanisation). Priests—distinguished through their
+distinctive robes—are the principal religious leaders one may see in
+daily life, maintaining their temples and delivering sermons, with High
+Priests doing the same for the High Temples that oversee many temples in
+a diocese in non-presbyterian denominations. The holiest site of Tankism
+is the Temple of the Descendance, located in Auxur at the traditional
+site of the first meeting of a human (Josiah) with a Holy (the First,
+Alvar) as described in Renescentia; it is a major destination for
+pilgrims as the first of the Holy Stations. Making a pilgrimage to it at
+least once is considered mandatory for all Tankists. Living Tanks have
+their own rites similar to those for humans for similar situations,
+including funerals. The *Anti-Tank* is what remains of the primordial
+chaos before the creation of the universe and is thus the manifestation
+of every sin, constantly tempting all to give up against the cruelty of
+the world and accept the natural decline of things. To Tankists, Terra
+was an earthly paradise separate from Heaven (the realm of divinity)
+that the Great Tank constructed over seven days, which was lost with the
+first murder (caused and abetted by the *Anti-Tank*’s corruption of
+humanity) and the banishment of humanity to Nova Terra as punishment for
+not only the murder but also letting it happen in the name of peace and
+not enraging the Great Tank.
 
 **Eschatology:** Tankist eschatology is deliberately symbolic and vague,
 and predicting the exact date of the end of the world is considered a
@@ -3646,38 +3855,46 @@ Septalibri (Prayers 3:3):
   elected by the Convention on the suggestion of the Archbishop of Monte
   Bianco. Uniquely, the Great Convention assumes the sovereign legal
   personality of the Montagnard Temple for its duration, before it
-  reverts to the Curia after it ends. Orthodox Tankism is most common in
-  Columba (e.g. Rapusia, Skiyia, Monte Bianco, Fillerant, etc.) and the
-  regions of the world where Columban influence has spread greatly like
-  former Skiyian colonies (e.g. New Skiyia, West Quaristanicaval),
-  though odd exceptions (like Dupeland) exist. Auxurian is the language
+  reverts to the Curia after it ends. The Curia also oversees the
+  activities of various institutes such as the Tancuit Order and the
+  Sisters of Charity. Orthodox Tankism is most common in Columba (e.g.
+  Rapusia, Skiyia, Monte Bianco, Fillerant, etc.) and the regions of the
+  world where Columban influence has spread greatly like former Skiyian
+  colonies (e.g. New Skiyia, West Quaristanicaval), though odd
+  exceptions (like Dupeland) exist. Classical Auxurian is the language
   of liturgy in the Montagnard Rite.
 
 - *Southern:* A unique modalist denomination established in the 10th
   century most prominent in West Libra which rejects the idea of the
   Triune Will, saying that the Great Tank is the one God that just so
   happens to have characteristics that are described as aspects of the
-  Triune Will elsewhere. Possesses a comprehensive code of civil law
-  based on centuries of accumulated religious jurisprudence, the
-  *Alqawaeid* (the Rules). Jesusese Tankism is a notable subdenomination
-  that believes that the Great Tank sent one human prophet—a man named
-  Jesus Christ, whose existence was attested by a relic depicting his
-  face (incidentally, recovered in Jesusland) and by Jesusese oral
-  history of a wise, miracle-performing sage after the time of the
-  Holies—to help guide humanity to redemption.
+  Triune Will by other denominations. It possesses a comprehensive code
+  of civil law based on centuries of accumulated religious jurisprudence
+  and collected traditions, the *Alqawaeid* (the Rules), which governs
+  everything from inheritance to marriage. They pray facing the holiest
+  site of Tankism, the Temple of Descendance. Jesusese Tankism is a
+  notable subdenomination that believes that the Great Tank sent one
+  human prophet—a man named Jesus Christ, whose existence was attested
+  by a relic depicting his face (incidentally, recovered in Jesusland)
+  and by Jesusese oral history of a wise, miracle-performing sage under
+  the authority of the Great Tank after the time of the Holies—to help
+  guide humanity to redemption.
 
 - *Reformed:* A text-centred and decentralised denomination with an
   emphasis on personal interpretation guided by discussion between the
   worshipful. However, it often produces more theologically conservative
   outcomes. It itself is divided into several varieties, such as
-  Montmartre’s own Montmartrism, Evangelicalism and Pentecostalism. It
-  is most prevalent in the UTP (where it was founded in 1519 by Jean de
-  Montmartre), Kingerse, Cartegenia and North Contana—all regions
-  relatively distant from Monte Bianco. Evangelical Tankists are
-  generally of the Reformed type and can be associated with both
-  political progressivism and conservatism. Unlike other denominations,
-  it considers the worship of the Twelve Holies individually rather than
-  as portions of the Great Tank to be idolatrous and thus heretical.
+  Montmartre’s own Montmartrism, Evangelicalism and Pentecostalism, of
+  which the more ritualistic Montmartrism is the most common by virtue
+  of being dominant in the UTP. It is most prevalent in the UTP (where
+  it was founded in 1519 by Jean de Montmartre), Kingerse, Cartegenia
+  and North Contana—all regions relatively distant from Monte Bianco.
+  Evangelical Tankists are generally of the Reformed type and can be
+  associated with both political progressivism and conservatism. They
+  are also known for their charity organisations, such as the
+  Evangelical Aid Association. Unlike other denominations, it considers
+  the worship of the Twelve Holies individually rather than as portions
+  of the Great Tank to be idolatrous and thus heretical.
 
 - *Episcopal/Anglican:* A hierarchical denomination that is independent
   of Monte Bianco’s authority and frequently adapts to the local
@@ -3685,7 +3902,7 @@ Septalibri (Prayers 3:3):
   denomination did so during the Thanksgiving Schism over the use of
   leavened bread during ceremonies (with Episcopalians endorsing it and
   Orthodox Tankists opposing it) and the validity of divorces endorsed
-  by clergy. Split between the High Temple (ritualistic, closer to
+  by clergy. It is split between the High Temple (ritualistic, closer to
   Orthodoxy) and the Low Temple (more personal, closer to Reformism). It
   originated in what would become Britannia-Ireland but was spread by
   its influence and trade.
@@ -3720,8 +3937,8 @@ the Tankmas Tank, a modern tank-spirit derived from older Columban and
 Hydran pre-Tankist traditions concerning mythical wintering Tanks whose
 appearances were considered a good sign for next year since the weather
 was mild (and thus survivable) enough for them to show up instead of
-hibernating, which were then combined with the idea of the Great Tank
-and Tankmas.
+hibernating, which were then combined with the idea of the Great Tank,
+pre-existing winter solstice traditions and Tankmas.
 
 **Symbol:** The Turret—the primary symbol of Tankism, of which a variant
 is depicted at the beginning of this section—is a heavily simplified
@@ -3729,13 +3946,17 @@ top-down silhouette of the turret of a Living Tank, which can be round
 or square or some other shape, and can be found on jewelry and the shape
 of grave markers.
 
-**Temple plan:** The floor plan of a Tankist temple (from the small
-village version to the grandest of High Temples) usually resembles a
-tank turret from above, with a long corridor from the entrance to the
-symmetrical central chamber. Sometimes, they have tall towers near the
-end of the “barrel” with belfries to call the faithful to worship.
+**Temples:** The floor plan of a Tankist temple, from the humble village
+version to the grandest of High Temples, usually resembles a tank turret
+from above, with a long corridor from the entrance to the symmetrical
+central chamber. Sometimes, they have tall towers near the end of the
+“barrel” with belfries to call the faithful to worship. Indeed, High
+Temples and basilicas (especially renowned temples) such as Notre-Tanc
+in Tank City and the High Temple of Monte Bianco are known for their
+beauty and immense scale, despite their differing architectural styles
+(tankic and neoclassicist respectively).
 
-###  Other Religions
+###  Other religions
 
 - **Vounism:** The polytheistic worship of the Twelve Vounians; dominant
   in Canausbel and Diplomatians, even though it originated in Atlantis
@@ -3762,7 +3983,7 @@ end of the “barrel” with belfries to call the faithful to worship.
   nominally (like viewing the Great Tank as the setter of the Eight
   Virtues), though discrimination against such syncretists is not
   unheard of, sadly. Most Ishani are spiritual but not religious,
-  believing that there is a supreme deity (Shangdi, “Lord God”) along
+  believing that there is a supreme deity *(Shangdi,* “Lord God”) along
   with other deities (like the Yellow Emperor) and spirits; revering
   them and their ancestors without formally organising a religion around
   it.
@@ -3805,10 +4026,10 @@ end of the “barrel” with belfries to call the faithful to worship.
 
 ## DIPLOMACY
 
-<img src="Nova Terra_ A Reference Document/media/image26.png"
+<img src="Nova Terra_ A Reference Document/media/image31.png"
 style="width:6.5in;height:3.01389in" />
 
-<img src="Nova Terra_ A Reference Document/media/image30.png"
+<img src="Nova Terra_ A Reference Document/media/image39.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Community of Nations (CoN):** An international organisation that
@@ -3865,7 +4086,7 @@ Skiyia, which is basically independent anyway. In fact, according to the
 Community of Nations, there are 63 states on Nova Terra, 60 of which are
 sovereign.
 
-<img src="Nova Terra_ A Reference Document/media/image11.png"
+<img src="Nova Terra_ A Reference Document/media/image19.png"
 style="width:2.62445in;height:1.9685in" />
 
 **Free Nations’ Alliance (FNA):** A UTP-led alliance largely made of
@@ -3896,7 +4117,7 @@ especially unsavoury but are also useful allies at the same time, they
 usually attempt to groom them into being a more palatable ally first
 before launching a coup if they resist.
 
-<img src="Nova Terra_ A Reference Document/media/image32.png"
+<img src="Nova Terra_ A Reference Document/media/image30.png"
 style="width:3.93773in;height:1.9685in" />
 
 **Taunfurt Pact:** A Rapusia-led conservative, realist and
@@ -3927,7 +4148,7 @@ by realpolitik, including overthrowing a democratically elected
 leftist-liberal coalition government in Central Hydra in 1952 to install
 a military dictatorship aligned with their interests there.
 
-<img src="Nova Terra_ A Reference Document/media/image34.png"
+<img src="Nova Terra_ A Reference Document/media/image32.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Socialist International:** A Canausbel-led alliance of socialist and
@@ -4045,8 +4266,8 @@ as fundamentally being a vehicle for preserving the privileges of the
 Great Powers.
 
 **Note on the Cold War:** The FNA and International, although
-ideologically adversarial, actually remain closer to neutral countries
-to each other. Each tries to sway the other to their side when any given
+ideologically adversarial, can find themselves diplomatically aligned in
+certain cases. Each tries to sway the other to their side when any given
 situation arises. Both say the other is misguided, but ultimately
 well-intentioned to some extent, and both claim the Taunfurt Pact’s
 “ideology” of anti-universalism is an excuse for the continuation of
@@ -4137,7 +4358,7 @@ the more notable examples:
 
 “En Dieu nous confions” (printed on banknotes and licence plates)
 
-<img src="Nova Terra_ A Reference Document/media/image1.png"
+<img src="Nova Terra_ A Reference Document/media/image13.png"
 style="width:2.95276in;height:1.9685in" />
 
 Pop. 208.28M \| GDP ₡682.45bn (₡686.2bn including Nouméa) \| Per capita
@@ -4633,17 +4854,19 @@ plain cross argent and fourteen white stars in the first quarter. This
 flag is famous across Nova Terra, in no small part thanks to Tankian
 culture and its spread.
 
-Language: Tankian. There is no central regulating body, which makes it
-fairly tolerant of archaisms and loanwords; it also has profanity-based
-conjugations. It is based principally upon the Tankian spoken in
-Champlain, which is located in approximately the middle of the original
-Nine.
+Language(s): Tankian. There is no central regulating body, which makes
+it fairly tolerant of archaisms and loanwords; it also has
+profanity-based conjugations. It is based principally upon the Tankian
+spoken in Champlain, which is located in approximately the middle of the
+original Nine. Skiyian is also commonly spoken in the southern regions
+on the border with New Skiyia; Armorican, Atlantean and Juneauan are
+spoken further up the Northwest.
 
 ### Rapusian Empire
 
 “Gott mit uns”
 
-<img src="Nova Terra_ A Reference Document/media/image65.png"
+<img src="Nova Terra_ A Reference Document/media/image61.png"
 style="width:2.95276in;height:1.9685in" />
 
 Pop. 315.29M (461.28M with dependencies) \| GDP ₡439.2bn (₡444.67bn
@@ -5154,23 +5377,24 @@ some concessions to Rapusia: known dual-use technologies would be
 allowed, like nuclear power, and significant portions of the war
 reparations to the UTP were annulled “in the interest of forgiveness.”
 The RNVP, which had much power by this point, exploited the complacency
-of the ICC that was intended to supervise it by lying that its rhetoric
-about “rebuilding Rapusian greatness” was just for show (when in fact,
-which was exactly what they were doing). In 1953, a bright flash and a
-mushroom cloud were spotted off the Stormy Sea coast of Rapusia.
-Although the official cause remains undetermined, many saw it as a
-Rapusian nuclear test, which would be in contravention of the Treaty,
-and the Commonwealth, Canausbel and Puschinia left the ICC in protest.
-However, due to Rapusia’s power and prestige (and their own war
-exhaustion), they could not actually do much to stop them from rearming
-in “secret” (though really, it was an open secret) and by the Rapusian
-Crisis of 1956, it was but a legal fiction. When the restrictions were
-officially lifted in 1958, Rapusia already had a sizable nuclear arsenal
-(and already Canausbel had prepared its own to counter it), the Navy was
-the third largest in the world and the Army was ready for its ranks to
-swell massively with over 600,000 activated paramilitary personnel
-mobilised as law enforcement personnel of the Internal Troops and the
-“construction battalions” of the *Black Reichswehr*.
+of the International Control Council that was intended to supervise it
+by lying that its rhetoric about “rebuilding Rapusian greatness” was
+just for show (when in fact, which was exactly what they were doing). In
+1953, a bright flash and a mushroom cloud were spotted off the Stormy
+Sea coast of Rapusia. Although the official cause remains undetermined,
+many saw it as a Rapusian nuclear test, which would be in contravention
+of the Treaty, and the Commonwealth, Canausbel and Puschinia left the
+Control Council in protest. However, due to Rapusia’s power and prestige
+(and their own war exhaustion), they could not actually do much to stop
+them from rearming in “secret” (though really, it was an open secret)
+and by the Rapusian Crisis of 1956, it was but a legal fiction. When the
+restrictions were officially lifted in 1958, Rapusia already had a
+sizable nuclear arsenal (and already Canausbel had prepared its own to
+counter it), the Navy was the third largest in the world and the Army
+was ready for its ranks to swell massively with over 600,000 activated
+paramilitary personnel mobilised as law enforcement personnel of the
+Internal Troops and the “construction battalions” of the *Black
+Reichswehr*.
 
 **Rapusian Crisis of 1956:** In the face of austerity and declining
 quality of life, many Rapusians took to the streets and demonstrated
@@ -5201,7 +5425,7 @@ protected languages under the revised Rapusian constitution of 1950.
 
 “Свобода, равенство, братство”
 
-<img src="Nova Terra_ A Reference Document/media/image6.png"
+<img src="Nova Terra_ A Reference Document/media/image18.png"
 style="width:3.93701in;height:1.9685in" />
 
 Pop. 294.65M \| GDP ₡372.43bn \| Per capita ₡1,264 \| Gini 28 \|
@@ -5675,15 +5899,16 @@ Mencius Sobchak in 1974 due to Aeltia’s retirement from politics until
 the Triumvirate’s collapse in 1980 amid calls for greater accountability
 and reform due to the Panic of 1978 and its aftershocks.
 
-Language: Canausbelite, which is—unusually—written in Patryllic script,
-unlike literally every other Canausbelic language (e.g. Puschinian,
-Mossovian, etc.), which are written in Universal Script.
+Language(s): Canausbelite, which is—unusually—written in Patryllic
+script, unlike literally every other Canausbelic language (e.g.
+Puschinian, Mossovian, etc.), which are written in Universal Script.
+Rashiri also continues to be spoken in Rashiristan.
 
 ### Commonwealth of Britannia-Ireland
 
 “Semper unita, semper eadem”
 
-<img src="Nova Terra_ A Reference Document/media/image8.png"
+<img src="Nova Terra_ A Reference Document/media/image11.png"
 style="width:3.27952in;height:1.9685in" />
 
 Pop. 72.7M (92.79M with dependencies) \| GDP ₡163.58bn (₡192.61bn
@@ -5855,13 +6080,13 @@ negotiated the Treaty of Porte-de-Galles that established “a state for
 the common weal” in 1603. He was a great patron of the arts and
 sciences, and the Commonwealth was thrust into the world stage due to
 its abrupt rise to cultural relevance. He died in 1616, handing the
-throne to his son Edward V, whose various dumb decisions threatened to
+throne to his son Edward VI, whose various dumb decisions threatened to
 undo everything his father did until Parliament asserted itself in the
 1640s and fought the Civil War.
 
 **President Robert II, of the house of Stewart** (1618-1701; r.
 1684-1689): Coming after the immensely popular and flamboyant (albeit
-autocratic) James I (r. 1657-1684), Robert II was just as autocratic but
+autocratic) James I (r. 1649-1684), Robert II was just as autocratic but
 not nearly as charismatic or competent. He attempted to advance legal
 equality for Orthodox Tankists, which due to his Rapusian wife led to
 the circulation of rumours. This, along with the enactment of several
@@ -6195,7 +6420,7 @@ colonies like Atlantean, Skiyian, Rapusian, Qurkian and Tungchounese.
 
 “Z namy Boh!”
 
-<img src="Nova Terra_ A Reference Document/media/image19.png"
+<img src="Nova Terra_ A Reference Document/media/image20.png"
 style="width:3.93701in;height:1.9685in" />
 
 Pop. 131.38M \| GDP ₡153.98bn \| Per capita ₡1,172 \| Gini 35 \|
@@ -6340,9 +6565,11 @@ Petro Kramar. However, the Minister-President and the Verkhovna Rada are
 essentially rubber stamps in substance for the various decisions of the
 Emperor and sometimes the aristocracy.
 
-Language: Puschinian, written in the Universal Script due to writing
+Language(s): Puschinian, written in the Universal Script due to writing
 reforms by King Bohman VI in the 1690s; the other languages of the
 Canausbelite family have followed suit aside from Canausbelite itself.
+Rapusian is also present, though it is in the process of being
+suppressed.
 
 ### Empire of Dai-Koku
 
@@ -6403,15 +6630,16 @@ to the aristocratic politics of the past. A surprisingly mountainous
 country on the Dai-Kokuese archipelago (including Nanto), with a largely
 temperate climate (with the north being cold and snowy).
 
-**Emperor Norihito (Emperor Banwa)** (1922-; r. 1952-): The Reigning
+**Emperor Norihito (Emperor Banwa)** (1922; r. 1952): The Reigning
 Emperor of Dai-Koku, who succeeded his father Yukihito (posthumously
-Emperor Tenkoku) after a regency. Although he is reserved, aloof from
-governance and polite as a Dai-Kokuese emperor ought to be, he maintains
-a degree of subtle yet significant influence. In his free time, he is a
-noted marine biologist specialising in mosasaurs and plankton.
-Privately, through the leakage of some of his letters in 1961 by a
-former secretary of his, he has shown some doubts about the morality of
-the activities of the megacorporations.
+Emperor Tenkoku) after a long regency that resulted from the latter’s
+prolonged mental illness. Although he is reserved, aloof from governance
+and polite as a Dai-Kokuese emperor ought to be, he maintains a degree
+of subtle yet significant influence. In his free time, he is a noted
+marine biologist specialising in mosasaurs and plankton. Privately,
+through the leakage of some of his letters in 1961 by a former secretary
+of his, he has shown some doubts about the morality of the activities of
+the megacorporations.
 
 **Prime Minister Hiroshi Kaga** (1912-; served 1961-): A reformist of
 the Rikken Minshuto (Constitutional Democratic Party) that nevertheless
@@ -6459,11 +6687,11 @@ robotics, electronics in general and increasingly automation. Rather
 than using automation to replace humans, they use automation on top of
 humans, so humans do the same amount of work to produce even more
 things, creating a middle class that is getting richer and richer and
-larger and larger. Possesses the Special Administrative Regions of Nanto
-and Choron, with pro-free trade laws different from those of the
-mainland that greatly benefit the zaibatsu which operate there. The
-keiretsu, the principal competitors to these zaibatsu, remain confined
-to the mainland for the time being.
+larger and larger. Dai-Koku possesses the Special Administrative Regions
+of Nanto and Choron, with pro-free trade and labour laws different from
+those of the mainland that greatly benefit the zaibatsu which operate
+there. The keiretsu, the principal competitors to these zaibatsu, remain
+confined to the mainland for the time being.
 
 **Big Four:** The Big Four (formerly Big Five) are the four most
 important zaibatsu that dominate the Dai-Kokuese economy, comprising
@@ -6556,10 +6784,10 @@ The Island Flower; a relatively diplomatically inclined archipelagic
 federation of states, a constitutional monarchy (Oswald V) and
 parliamentary democracy. Unlike the Commonwealth, though, Diplomatian
 parliamentary democracy remains constrained by a Constitution and a
-Charter of Rights, and the Folcthing (Parliament) elected using a
-constituency system is unicameral and sits at Thingstow in Ambessa. The
-Constitution and the Charter of Rights were introduced after the 1864
-Diplomatian Revolution that ended absolute monarchy, instated
+Charter of Rights, and the *Folcthing* (Parliament) elected using a
+constituency system is unicameral and sits at *Thingstow* in Ambessa.
+The Constitution and the Charter of Rights were introduced after the
+1864 Diplomatian Revolution that ended absolute monarchy, instated
 constitutional monarchy and provoked the beginning of the decline of the
 long-powerful aristocracy. A federation of states, with its name coming
 from the fact that it was formed principally by diplomacy and outright
@@ -6567,43 +6795,57 @@ purchasing territories (unlike many other countries on Nova Terra at the
 same time), though conflict was involved, including the Eureka Revolt of
 1616, an early attempt to wrest control from the powerful aristocracy of
 magnates and nobles that controlled the country at the time and had made
-the push for federation in the first place. The SDP has been politically
-dominant since 1889 and their enactment of the New Economic Policy (a
-radical, social-democratic economic policy that changed Nova Terran
-economic thought). Diplomatians is a member of the FNA which prefers
-soft power, diplomacy and plausible deniability over force much like the
-UTP (with Diplomatian interference in the 1962 Horonyian elections being
-a common allegation to bring up against it). Diplomatians is Horonyia
-and Dai-Koku’s principal rival for influence in the region of Cetus and
-Southeast Antares. Although universally recognised as a Great Power
-since the mid-19th century, before the Great War, it was generally seen
-as an oddity; an eccentric nation in the bottom-right corner in the map
-influencing tiny islands that nobody cared about, at least until it
-joined the Grand Alliance, won the Great War, and gained a permanent
-seat at the Community of Nations Great Council. Parliament is dominated
-by the Social-Democratic Party, which has ruled almost continuously
-since 1889 and their platform of the New Economic Policy, though the
-Liberal-Agrarian coalition does oppose them and elections are broadly
-considered to be free and fair. It has a close alliance with the
-Commonwealth (both are island monarchies and are actually linguistically
-compatible; Diplomatian remains more archaic). The temperate coasts are
-separated from the desertic inland (called the Nullarbor) by mountains,
-with the especially prominent range that follows the east coast that
-traps rain on the east coast being called the Diplomatian Range.
-Diplomatians also currently holds the CoN mandate for the South Seas
-Islands taken from Rapusia and Dai-Koku (although during the war Rapusia
-nominally held sovereignty over them, in practice Dai-Koku occupied them
-and used them as bases and installations; it was a rather confusing
-affair) during the Great War, though independence movements continue to
-demonstrate for a revision in this status; it granted by 1980 despite
-hiccups involving a market-liberal group, the Liberty Foundation,
-wanting to turn the Favali Islands into a tropical tax haven in the
-midst of the Great Crisis. “Diplomatians” as a name is actually a
-representation of an exonym emerging from the relatively diplomatic
-nature of the country in comparison to everyone else at the time of the
-country’s founding in the 17th century; “Folcland” is a closer rendering
-of the native Diplomatian name. Diplomatians is known for its murderous
-wildlife, including the infamous drop bears of the Nullarbor.
+the push for federation in the first place. Over the course of the
+following century, Diplomatians then expanded further north into the
+tropical Inanic islands through the aforementioned mixture of diplomacy
+and purchase, though sometimes there was conflict as Diplomatian
+settlers arrived and clashed with the natives. The SDP has been
+politically dominant since 1889 and their enactment of the New Economic
+Policy (a radical, social-democratic economic policy that changed Nova
+Terran economic thought). Diplomatians is a member of the FNA which
+prefers soft power, diplomacy and plausible deniability over force much
+like the UTP (with Diplomatian interference in the 1962 Horonyian
+elections being a common allegation to bring up against it).
+Diplomatians is Horonyia and Dai-Koku’s principal rival for influence in
+the region of Cetus and Southeast Antares. Although universally
+recognised as a Great Power since the mid-19th century, before the Great
+War, it was generally seen as an oddity; an eccentric nation in the
+bottom-right corner in the map influencing tiny islands that nobody
+cared about, at least until it joined the Grand Alliance, won the Great
+War, and gained a permanent seat at the Community of Nations Great
+Council. Parliament is dominated by the Social-Democratic Party, which
+has ruled almost continuously since 1889 and their platform of the New
+Economic Policy, though the Liberal-Agrarian coalition does oppose them
+and elections are broadly considered to be free and fair. Some observers
+have warned that this dominant-party system could result in complacency,
+but their warnings have not yet become reality; in fact, there is much
+competition within the SDP itself between its more labour-oriented,
+culturally conservative wing and the more technocratic, culturally
+moderate wing represented by Charles Ebbott. It has a close alliance
+with the Commonwealth (both are island monarchies and are actually
+linguistically compatible; however, Diplomatian remains more archaic).
+Diplomatians is divided into 16 states (mostly on the temperate east
+coast, though some of the northern regions have been organised into
+states) and three territories, the former of which are divided into 386
+traditional counties that serve as additional markers of identity for
+the population. The temperate coasts are separated from the desertic
+inland (called the Nullarbor) by mountains, with the especially
+prominent range that follows the east coast that traps rain on the east
+coast being called the Diplomatian Range. Diplomatians also currently
+holds the CoN mandate for the South Seas Islands taken from Rapusia and
+Dai-Koku (although during the war Rapusia nominally held sovereignty
+over them, in practice Dai-Koku occupied them and used them as bases and
+installations; it was a rather confusing affair) during the Great War,
+though independence movements continue to demonstrate for a revision in
+this status; it granted by 1980 despite hiccups involving a
+market-liberal group, the Liberty Foundation, wanting to turn the Favali
+Islands into a tropical tax haven in the midst of the Great Crisis.
+“Diplomatians” as a name is actually a representation of an exonym
+emerging from the relatively diplomatic nature of the country in
+comparison to everyone else at the time of the country’s founding in the
+17th century; “Folcland” is a closer rendering of the native Diplomatian
+name. Diplomatians is known for its murderous wildlife, including the
+infamous drop bears of the Nullarbor.
 
 **King Oswald V** (1898-; r. 1955-): The current King of the
 Diplomatians; a neutral figurehead in the same vein as the
@@ -6656,8 +6898,9 @@ Federal Armed Forces and the Diplomatian Air and Space Research
 Institute (DASRI) operate many airships as well, for reconnaissance,
 airborne early warning and control, logistics and atmospheric research.
 Diplomatian airships as a whole are an iconic cultural symbol of the
-country’s eccentric practicality, and the DFS *Mistral* of DASRI is a
-particularly iconic symbol of Diplomatian scientific advancement.
+country’s eccentric practicality, and the DFS *Mistral,* the flagship of
+Diplomatian Airways, is a particularly iconic symbol of Diplomatian
+scientific advancement.
 
 **Grammatical quirk:** When referring to a group of people of
 Diplomatian nationality, “Diplomatians” is plural, but when referring to
@@ -6679,8 +6922,8 @@ technology is fairly advanced like the other branches; they have an
 unfortunate reputation as the runt of the armed forces. Diplomatian
 technology has been described as brilliant, overengineered and
 occasionally alarming; one columnist of *Le Temps* described the pace of
-their advances as “a race with themselves to make manmade horrors within
-comprehension,” as demonstrated with their construction of an
+the advances of DASRI as “a race with themselves to make manmade horrors
+within comprehension,” as demonstrated with their construction of an
 experimental directed-energy weapon (more precisely a chemical laser
 system) designed to shoot down enemy ICBMs and aircraft, officially
 titled Project Excalibur and the Anti-Ballistic Missile Defence System
@@ -6709,18 +6952,19 @@ However, Diplomatians has already launched several satellites and has
 begun to launch probes towards the Moon and has plans to launch a probe
 to Zalo.
 
-Language: Diplomatian. The Diplomatian language is distantly related to
-Britannian, but is considerably more archaic than it, having not gone
+Language(s): Diplomatian. The Diplomatian language is distantly related
+to Britannian, but is considerably more archaic than it, having not gone
 through several major vowel shifts (though some mutual intelligibility
 exists), which may be part of why the Commonwealth and Diplomatians are
 close allies. In linguistic circles, Diplomatian is jocularly described
-as being the country bumpkin of world languages.
+as being the country bumpkin of world languages. Other indigenous
+languages are spoken on the northern islands, such as Leleme.
 
 ### Ishani Empire
 
 “受命於天 既壽永昌”
 
-<img src="Nova Terra_ A Reference Document/media/image60.png"
+<img src="Nova Terra_ A Reference Document/media/image23.png"
 style="width:2.95462in;height:1.9685in" />
 
 Pop. 548.91M \| GDP ₡117.47bn \| Per capita ₡214 \| Gini 53 \| Territory
@@ -6896,8 +7140,8 @@ quarter, with a white sun, the Imperial Sun, with twelve small rays that
 do not extend to the edges in the canton. This sun is often cut out in
 Ishani flags used in protests against the regime.
 
-Language: “Ishani.” There actually exists a great continuum of Ishanic
-languages, many of which are mutually unintelligible like the
+Language(s): “Ishani.” There actually exists a great continuum of
+Ishanic languages, many of which are mutually unintelligible like the
 Tungchounese spoken in Tungkuo, but for the purposes of interprovincial
 communication a variant of the Arlsrest dialect (Standard Ishani, or
 Putonghua) is used.
@@ -6906,7 +7150,7 @@ Putonghua) is used.
 
 “Ordo et progressio”
 
-<img src="Nova Terra_ A Reference Document/media/image42.png"
+<img src="Nova Terra_ A Reference Document/media/image37.png"
 style="width:3.93939in;height:1.9685in" />
 
 Pop. 88.3M \| GDP ₡95.81bn \| Per capita ₡1,085 \| Gini 56 \| Territory
@@ -7088,20 +7332,21 @@ Tankism, a significant Vounist minority exists in the northeast and the
 coasts. Tzantium (like most cities in Auxur) has walkable slums, a
 single metro line using wooden 1910s rolling stock that was also
 designed to be usable on Tzantium’s tram lines and signs in serif
-ALLCAPS as if the Empire never died. An enthusiastic football country,
-being a regular at the AIF World Cup, and characterised by a chaotic,
-improvisational style derived from street football traditions. The
-ancient philosopher Tacticus wrote the Usus et Theoria Belli Stultorum
-in the 4th century NE (during the Auxurian Peace, where Auxur dominated
-the world in the aftermath of the decline of Atlantis), Nova Terra’s
-primary military treatise; Tacticus denied any of its brilliance
-(describing it as an introductory guide for fools), but his more
-sophisticated works were lost, and this introductory tutorial, with its
-disproportionate amount of wit in comparison with its reputation, became
-canonical to Nova Terran military theory. Often stereotyped as
-dark-skinned, sultry and sophisticated, except for when they are not.
-The Auxurian flag is a simple horizontal tricolour of white, green and
-blue.
+ALLCAPS as if the Empire never died; indeed, it retains city walls built
+during the time of the early Empire. Auxur is also an enthusiastic
+football country, being a regular at the AIF World Cup, and
+characterised by a chaotic, improvisational style derived from street
+football traditions. The ancient philosopher Tacticus wrote the Usus et
+Theoria Belli Stultorum in the 4th century NE (during the Auxurian
+Peace, where Auxur dominated the world in the aftermath of the decline
+of Atlantis), Nova Terra’s primary military treatise; Tacticus denied
+any of its brilliance (describing it as an introductory guide for
+fools), but his more sophisticated works were lost, and this
+introductory tutorial, with its disproportionate amount of wit in
+comparison with its reputation, became canonical to Nova Terran military
+theory. Often stereotyped as dark-skinned, sultry and sophisticated,
+except for when they are not. The Auxurian flag is a simple horizontal
+tricolour of white, green and blue.
 
 **Auxurian Crisis of 1961:** The Auxurian Crisis saw tensions between
 the politically engaged members of the Auxurian military and the
@@ -7122,9 +7367,9 @@ arrests of top officials were avoided, and more radical elements of
 Auxurian society felt more comfortable operating in the open with the
 stand of the military.
 
-Language: Auxurian. Auxurian is a relatively conservative language, even
-in the Vulgar Auxurian that is most commonly used, in contrast to the
-even more conservative Classical Auxurian, the variant used for
+Language(s): Auxurian. Auxurian is a relatively conservative language,
+even in the Vulgar Auxurian that is most commonly used, in contrast to
+the even more conservative Classical Auxurian, the variant used for
 pretentious mottoes (including that of Auxur itself); it is a fairly
 prominent case of diglossia even if the average Auxurian generally knows
 both to some extent. Writing works entirely in Vulgar Auxurian has
@@ -7138,7 +7383,7 @@ Michaelis Tremblaius.
 
 “Istina prevladava”
 
-<img src="Nova Terra_ A Reference Document/media/image27.png"
+<img src="Nova Terra_ A Reference Document/media/image33.png"
 style="width:3.93939in;height:1.9685in" />
 
 Pop. 222.13M \| GDP ₡114.4bn \| Per capita ₡515 \| Gini 34 \| Territory
@@ -7237,7 +7482,7 @@ quite likely that Timernond becomes a Great Power-level power by the
 1970s; it is a matter of when, not if it will be recognised or attempt
 to demand this status.
 
-Language: Timernondese, a Canausbelic language which was originally
+Language(s): Timernondese, a Canausbelic language which was originally
 meant (when it was created in the 1840s) to be a general pidgin of the
 major languages spoken in its territory intended to be understood to
 varying degrees by most on the subcontinent. However, over the course of
@@ -7248,7 +7493,7 @@ However, the Timernondese still feel very strong attachment towards
 their own state within the federation, and many view Timernond as a
 multinational state.
 
-<img src="Nova Terra_ A Reference Document/media/image35.png"
+<img src="Nova Terra_ A Reference Document/media/image17.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Monte Bianco:** An infamously politically unstable, fiercely
@@ -7288,7 +7533,7 @@ The flag of Monte Bianco is unusual in that it is principally formed by
 triangles, with the largest triangle being a white isosceles triangle
 between a green and a red one, with a golden fleur-de-lys in the middle.
 
-<img src="Nova Terra_ A Reference Document/media/image67.png"
+<img src="Nova Terra_ A Reference Document/media/image63.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Qurkia:** A West Libran military dictatorship and one-party state
@@ -7324,7 +7569,7 @@ capable of projecting power around Libra. The flag of Qurkia is a
 horizontal triband of green, white and orange, with three golden stars
 in the middle. Capital: Aleasima.
 
-<img src="Nova Terra_ A Reference Document/media/image17.png"
+<img src="Nova Terra_ A Reference Document/media/image4.png"
 style="width:3.125in;height:2.08333in" />
 
 **North Contana:** A nationalist and neutral unitary parliamentary
@@ -7360,7 +7605,7 @@ to never speak of this ever again. The North Contanan language is
 closely related to the Contanan language spoken in Contana but has
 retained more antique features. Capital: Nordhavn.
 
-<img src="Nova Terra_ A Reference Document/media/image20.png"
+<img src="Nova Terra_ A Reference Document/media/image27.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Horonyia:** The world’s largest island nation (archipelagic, with
@@ -7395,7 +7640,7 @@ century took quite a bit of Otter land. The flag of Horonyia is white,
 with two red isosceles triangles that extend from the fly and the hoist
 and meet in the middle, with an eagle in the middle. Capital: Silisol.
 
-<img src="Nova Terra_ A Reference Document/media/image16.png"
+<img src="Nova Terra_ A Reference Document/media/image1.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Skiyia:** An authoritarian West Columban constitutional monarchy that
@@ -7440,7 +7685,7 @@ triband of red, yellow and blue (with the yellow stripe taking up half
 of the height of the flag), with a black eagle in the middle but closer
 to the hoist side. Capital: Augusta.
 
-<img src="Nova Terra_ A Reference Document/media/image45.png"
+<img src="Nova Terra_ A Reference Document/media/image53.png"
 style="width:3.93701in;height:1.9685in" />
 
 **New Skiyia:** Nominally a viceroyalty and the last remnant of the
@@ -7471,7 +7716,7 @@ is blue and white per saltire and prominently features a red saltire,
 with a small crown of Skiyia just above that saltire. Capital: Nueva
 Alacante.
 
-<img src="Nova Terra_ A Reference Document/media/image64.png"
+<img src="Nova Terra_ A Reference Document/media/image65.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Central Land:** A tropical, minarchist island democracy and a federal
@@ -7504,7 +7749,7 @@ linguists, it is a useful reminder that humans are not native to Nova
 Terra. Principally Vounist in religion. The flag of Central Land is
 quartered black and gold. Capital: Vlanderleen.
 
-<img src="Nova Terra_ A Reference Document/media/image14.png"
+<img src="Nova Terra_ A Reference Document/media/image12.png"
 style="width:2.95276in;height:1.96991in" />
 
 **Sharisam:** An unusually dense and highly populated oligarchic
@@ -7526,7 +7771,7 @@ Eastern Tankist, as it is the homeland of the denomination. The flag is
 principally green, with golden threading horizontally dividing the flag
 into thirds, with a golden scimitar being the charge. Capital: Colconda.
 
-<img src="Nova Terra_ A Reference Document/media/image43.png"
+<img src="Nova Terra_ A Reference Document/media/image47.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Cartegenia:** A Ustayaris (“master-race”) democracy with aristocratic
@@ -7565,7 +7810,7 @@ triband of white, black and red, with a square blue canton that is wide
 as the stripes, with five stars organised in an X pattern (with the
 middle star being the largest). Capital: Cape Phoenice.
 
-<img src="Nova Terra_ A Reference Document/media/image7.png"
+<img src="Nova Terra_ A Reference Document/media/image5.png"
 style="width:3.28001in;height:1.9685in" />
 
 **Kannan:** A libertarian frontier republic; marked by hedonism, oil and
@@ -7601,7 +7846,7 @@ concentrated. The flag of Kannan is a horizontal triband of white, sky
 blue and red, with a black chevron with a white star, tilted slightly.
 Capital: St-Magdalen.
 
-<img src="Nova Terra_ A Reference Document/media/image55.png"
+<img src="Nova Terra_ A Reference Document/media/image58.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Kingerse:** An industrial and constitutionally neutral federal
@@ -7633,7 +7878,7 @@ tricolour of green, white and red. The currency is the florin, which was
 decimalised in 1901 and now is one of the most popular currencies on the
 forex market due to its stability. Capital: Kuusaaq.
 
-<img src="Nova Terra_ A Reference Document/media/image4.png"
+<img src="Nova Terra_ A Reference Document/media/image10.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Konnelia:** A socialist, southeast Antarean, largely tropical nation
@@ -7665,9 +7910,9 @@ independence. Despite an adversarial relationship with Ishanis, the
 Konnelian language continues to be written in hanja, which are Ishani
 characters. The flag of Konnelia is largely red, with a large red
 eight-pointed star with a golden border containing a golden hammer and
-sickle, with some laurels below that star. Capital: Chongjin.
+sickle, with some laurels below that star. Capital: Hanseong.
 
-<img src="Nova Terra_ A Reference Document/media/image9.png"
+<img src="Nova Terra_ A Reference Document/media/image6.png"
 style="width:2.95462in;height:1.9685in" />
 
 **West Quaristanicaval:** A democratic capitalist nation located on the
@@ -7697,7 +7942,7 @@ flag of West Quaristanicaval features a vertical triband of sky blue and
 white, with a golden eight-pointed star in the middle. Capital: Santa
 Anna.
 
-<img src="Nova Terra_ A Reference Document/media/image49.png"
+<img src="Nova Terra_ A Reference Document/media/image44.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Pangarap:** A totalitarian indigenist military dictatorship; the most
@@ -7740,7 +7985,7 @@ as part of the project of “de-imperialisation” and the rebirth of
 triband of red, white and green, with a white disc containing a black
 sword pointed upwards. Capital: Lago Salgado.
 
-<img src="Nova Terra_ A Reference Document/media/image31.png"
+<img src="Nova Terra_ A Reference Document/media/image45.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Democria:** A chaotic, ochlocratic and ostensibly progressive state
@@ -7769,7 +8014,7 @@ northern coast, which it has managed to somewhat use to mixed results.
 The flag of Democria is a flag with five stripes; three sky blue and two
 white. Capital: Democria City, formerly San Miguel.
 
-<img src="Nova Terra_ A Reference Document/media/image10.jpg"
+<img src="Nova Terra_ A Reference Document/media/image21.jpg"
 style="width:3.27952in;height:1.9685in" />
 
 **Fillerant:** A small, heavily industrialised and mountainous monarchy
@@ -7792,7 +8037,7 @@ Rapusia and remaining tensions with Skiyia over annexed North Savantia.
 However, Fillerant remains firmly neutral for the time being, and is in
 fact a member of the Neutrality Pact. Capital: Scuorla.
 
-<img src="Nova Terra_ A Reference Document/media/image57.png"
+<img src="Nova Terra_ A Reference Document/media/image49.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Pacifica:** A decently large island nation governed by a relatively
@@ -7819,7 +8064,7 @@ officially designed to merely advise the King. Surprisingly, it accepted
 Konnelia’s invitation to join the Southeast Antarean Economic Union
 despite the objections of Rapusia. Capital: Majarna.
 
-<img src="Nova Terra_ A Reference Document/media/image24.png"
+<img src="Nova Terra_ A Reference Document/media/image26.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Aarbrau:** A small, matriarchal South Hydran parliamentary monarchy.
@@ -7843,7 +8088,7 @@ horizontal triband of white and red (the red stripe being twice as big),
 with the arms of Aarbrau (azure, with an Iron Cross or). Capital:
 Monterrey.
 
-<img src="Nova Terra_ A Reference Document/media/image18.png"
+<img src="Nova Terra_ A Reference Document/media/image3.png"
 style="width:3.125in;height:2.08333in" />
 
 **Traroria:** An authoritarian council-socialist (Maximalist)
@@ -7868,29 +8113,31 @@ increasing desertion rates amongst adult soldiers. The flag of Traroria
 is split per pale in blue and white, with the blue portion having a red
 star with a golden border. Capital: Trarormen.
 
-<img src="Nova Terra_ A Reference Document/media/image50.png"
+<img src="Nova Terra_ A Reference Document/media/image55.png"
 style="width:2.9538in;height:1.9685in" />
 
 **Cavalistan:** A left-wing nationalist, Bourquist and desertic country
 with a northern section that possesses an Annular climate, and which
 holds the vast majority of the population. However, the bottom
 three-quarters of the country, occupied by the Khalian Desert, remains
-borderline uninhabitable aside from oases. A former Qurkian colony that
-gained independence in 1911. It is also a notable exporter of petroleum.
-Historically nomadic but forced sedentarisation enacted by Qurkian
-authorities in the 15th-19th centuries has led in part to a modern
-Cavali sedentary culture; only those of the south of the country in the
-isolated Khalian Desert remain nomadic. They once fought a war with
-Kekistan (see the Flame War) and won it; they are still quite proud of
-that fact. Very complicated relations with Skiyia (due to the Great War,
-where the Skiyian Republic attempted to unite Cavalistan through force),
-though both at the very least have historically been opposed to Qurkia
-and frequently cooperate to oppose the latter’s efforts to dominate West
-Libra as it did long ago. The flag of Cavalistan is a tricolour, with a
-red field, a blue canton and five golden stars in that canton in an X
-pattern like on the flag of Cartegenia. Capital: Har-Imina.
+borderline uninhabitable aside from oases. A former Qurkian frontier and
+vassal home to corsairs who captured, enslaved and ransomed Columban and
+Tankian sailors until the 1810s that gained independence in 1911. It is
+also a notable exporter of petroleum. Historically nomadic but forced
+sedentarisation enacted by Qurkian authorities in the 15th-19th
+centuries has led in part to a modern Cavali sedentary culture; only
+those of the south of the country in the isolated Khalian Desert remain
+nomadic. They once fought a war with Kekistan (see the Flame War) and
+won it; they are still quite proud of that fact. Very complicated
+relations with Skiyia (due to the Great War, where the Skiyian Republic
+attempted to unite Cavalistan through force), though both at the very
+least have historically been opposed to Qurkia and frequently cooperate
+to oppose the latter’s efforts to dominate West Libra as it did long
+ago. The flag of Cavalistan is a tricolour, with a red field, a blue
+canton and five golden stars in that canton in an X pattern like on the
+flag of Cartegenia. Capital: Har-Imina.
 
-<img src="Nova Terra_ A Reference Document/media/image36.png"
+<img src="Nova Terra_ A Reference Document/media/image14.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Kekistan:** An authoritarian-conservative and occasionally
@@ -7911,7 +8158,7 @@ worshiped a god named Kek, who gave the country its current name. The
 flag of Kekistan is a horizontal tricolour of black, white and green.
 Capital: Gorazin.
 
-<img src="Nova Terra_ A Reference Document/media/image46.png"
+<img src="Nova Terra_ A Reference Document/media/image57.png"
 style="width:3.51477in;height:1.9685in" />
 
 **Jesusland:** A theodemocratic republic in West Libra, with Qurkia to
@@ -7936,7 +8183,7 @@ the cardinal directions and the fourfold path of redemption for
 humanity), with a red field, a yellow saltire and a yellow cross.
 Capital: Istenhegyi.
 
-<img src="Nova Terra_ A Reference Document/media/image47.png"
+<img src="Nova Terra_ A Reference Document/media/image46.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Trade Confederacy (Salmana):** A small mercantile oligarchy on the
@@ -7953,7 +8200,7 @@ disgruntled unpaid intern. In contrast, many outside the FNA believe
 that the unpaid intern was paid by OSIS to perform the assassination in
 a win-win deal. Capital: Salmana.
 
-<img src="Nova Terra_ A Reference Document/media/image33.png"
+<img src="Nova Terra_ A Reference Document/media/image42.png"
 style="width:3.14916in;height:1.9685in" />
 
 **Central Hydra:** A federal republic located in Central Hydra (formerly
@@ -7977,7 +8224,7 @@ corruption. The flag of Central Hydra features a horizontal triband of
 sky blue and white, with five sky blue stars in the blue stripe.
 Capital: Ciudad Maria.
 
-<img src="Nova Terra_ A Reference Document/media/image56.png"
+<img src="Nova Terra_ A Reference Document/media/image59.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Flipadossa:** A socialist military dictatorship located in South
@@ -8006,7 +8253,7 @@ by Pangarap since 1935. Their flag is a horizontal tricolour of red,
 blue and yellow, with a white disc with golden laurel leaves and a red
 star. Capital: Floresti.
 
-<img src="Nova Terra_ A Reference Document/media/image28.png"
+<img src="Nova Terra_ A Reference Document/media/image24.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Ataraxia:** A republic located just south of Canausbel, home to a very
@@ -8026,7 +8273,7 @@ strong economic growth derived from industrialisation funded by
 Canausbel. The flag of Ataraxia features a vertical tricolour of black,
 white and red, with a gold medallion in the middle. Capital: Alexandria.
 
-<img src="Nova Terra_ A Reference Document/media/image61.png"
+<img src="Nova Terra_ A Reference Document/media/image64.png"
 style="width:3.93701in;height:1.9685in" />
 
 **Dupeland:** An impoverished theocratic monarchy and one of the
@@ -8046,7 +8293,7 @@ internationally isolated in the aftermath of the Great War. The flag of
 Dupeland is a horizontal tricolour of red, green and yellow, with the
 crown of Dupeland in the upper hoist. Capital: Auranga.
 
-<img src="Nova Terra_ A Reference Document/media/image3.png"
+<img src="Nova Terra_ A Reference Document/media/image7.png"
 style="width:2.9292in;height:1.9685in" />
 
 **Spezia** (formerly known as Isla Carlos)**:** A countercultural
@@ -8078,7 +8325,7 @@ Democria since the latter’s establishment. Socialist International
 observer. The flag features an orange, white and blue tricolour with two
 stars (orange and blue). Capital: Keanu City, formerly Ciudad Carlos.
 
-<img src="Nova Terra_ A Reference Document/media/image54.png"
+<img src="Nova Terra_ A Reference Document/media/image52.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Syudd:** An immensely corrupt federal state in East Libra that was
@@ -8118,7 +8365,7 @@ into Dupeland and Rapusian Libra in 1980, Rapusia and Dupeland launched
 a joint “Special Military Operation” that toppled the regime and placed
 it under a puppet state.
 
-<img src="Nova Terra_ A Reference Document/media/image25.png"
+<img src="Nova Terra_ A Reference Document/media/image67.png"
 style="width:3.93939in;height:1.9685in" />
 
 **Free Cities:** A decentralised federation of mercantile city-states in
@@ -8147,7 +8394,7 @@ claimant to Marie Augusta, Prince Charles of Rapusia, was the Archon for
 a while after the end of that war until his death in 1768. Capital:
 Ildun.
 
-<img src="Nova Terra_ A Reference Document/media/image53.png"
+<img src="Nova Terra_ A Reference Document/media/image51.png"
 style="width:3.93939in;height:1.9685in" />
 
 **Suleymania:** A north Libran emirate and an elective monarchy made of
@@ -8166,7 +8413,7 @@ Rafaristan War which, incidentally, exposed Suleymania’s own
 spectacular, almost buffoonish military incompetence, dubbed cliché by
 Tankian defence analysts. Capital: Jaffa.
 
-<img src="Nova Terra_ A Reference Document/media/image5.png"
+<img src="Nova Terra_ A Reference Document/media/image9.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Kirbistan:** A small South Hydran state that was once a Skiyian colony
@@ -8183,7 +8430,7 @@ state. Rivals with Flipadossa even under Skiyian rule, with border
 skirmishes regularly occurring between the two nations over their
 disputed territories. Capital: Ecuador.
 
-<img src="Nova Terra_ A Reference Document/media/image44.png"
+<img src="Nova Terra_ A Reference Document/media/image34.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Androsia:** An aggressively patriarchal nation where women are legally
@@ -8218,7 +8465,7 @@ speaking a more conservative form called Katharevousa (in contrast to
 the dialect of Atlantis, called Demotic). The flag of Androsia
 prominently features the male symbol. Capital: Andropolis.
 
-<img src="Nova Terra_ A Reference Document/media/image38.png"
+<img src="Nova Terra_ A Reference Document/media/image35.png"
 style="width:2.95462in;height:1.9685in" />
 
 **Gyattisland:** A federation of tribal kingdoms (itself ruled by an
@@ -8235,7 +8482,7 @@ basis of the name of the country in the Britannian-speaking world),
 which coincidentally aligns with the native name for the region
 (Gyataman). Capital: Gwera.
 
-<img src="Nova Terra_ A Reference Document/media/image63.png"
+<img src="Nova Terra_ A Reference Document/media/image56.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Varengia:** A diverse, autocratic kingdom in East Libra that is one of
@@ -8253,19 +8500,19 @@ well-known for his lavish ceremonies despite his country being severely
 impoverished and often fighting itself. A founding member of the
 Taunfurt Pact. Capital: Sumbaku.
 
-<img src="Nova Terra_ A Reference Document/media/image22.png"
+<img src="Nova Terra_ A Reference Document/media/image29.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Undestanindestre:** A small, mountainous, technocratic monarchy in
 south Antares bordering both Ishanis and Timernond (and a little bit of
-Sharisam). Despite the monarchism, it has seemingly decided to adopt the
+Sharisam). Despite its monarchism, it has seemingly decided to adopt the
 principles of economic organisation of Bourquism and is thus an observer
-in the Socialist International. Culturally tied to Timernond. Facing a
-nationalist, republican insurgency sponsored by Ishanis, violently
-repressed with the support of Canausbelite military advisors. Capital:
-Ordon.
+in the Socialist International. Culturally tied to Timernond. It is
+currently facing a nationalist, republican insurgency sponsored by
+Ishanis, violently repressed with the support of Canausbelite military
+advisors. Capital: Ordon.
 
-<img src="Nova Terra_ A Reference Document/media/image39.png"
+<img src="Nova Terra_ A Reference Document/media/image43.png"
 style="width:2.62584in;height:1.9685in" />
 
 **Shirekia:** A small island theocracy under Canausbelite protection.
@@ -8278,7 +8525,7 @@ prosperous due to its strategic position where the Ataraxian Sea and the
 Timernondese Ocean meet, thus allowing it to control the
 Annular-Timernondese trade. Capital: Honhon.
 
-<img src="Nova Terra_ A Reference Document/media/image59.png"
+<img src="Nova Terra_ A Reference Document/media/image38.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Maralgorange:** An oligarchic harbour city-state enclaved by Democria
@@ -8299,7 +8546,7 @@ and the poor, the exploitation of foreign labourers and the gaudiness of
 the place. It is officially neutral and part of the Neutrality Pact, but
 in practice is somewhat pro-Rapusia.
 
-<img src="Nova Terra_ A Reference Document/media/image58.png"
+<img src="Nova Terra_ A Reference Document/media/image66.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Rafaristan:** A semi-constitutional monarchy located on the west coast
@@ -8317,7 +8564,7 @@ a hotbed of slavery and human trafficking before the present regime,
 with Tankian cooperation, suppressed it over the course of the 1950s.
 Capital: Shinieh.
 
-<img src="Nova Terra_ A Reference Document/media/image12.png"
+<img src="Nova Terra_ A Reference Document/media/image8.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Erama:** A socialist republic established in 1956 by a
@@ -8333,7 +8580,7 @@ Named after a local pagan trickster deity named Eram, with Erama being
 “the land of the followers of Eram.” Much of the north is occupied by
 the Khalian Desert. Capital: Birsh.
 
-<img src="Nova Terra_ A Reference Document/media/image41.png"
+<img src="Nova Terra_ A Reference Document/media/image22.png"
 style="width:2.09834in;height:1.5748in" />
 
 **Karpia:** A socially liberal island nation in the Hydran Sea region.
@@ -8351,7 +8598,7 @@ Democria, the original inhabitants of the region were accepted into
 society, even if it caused strife later on. However, censorship,
 populism and corruption remain pervasive. Capital: Sorelhel.
 
-<img src="Nova Terra_ A Reference Document/media/image37.png"
+<img src="Nova Terra_ A Reference Document/media/image41.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Elitamji:** A former Rapusian protectorate (though still a Rapusian
@@ -8374,7 +8621,7 @@ almost all imports being heavily restricted. However, it does export raw
 materials and precious metals, along with horticultural products that
 can be easily grown in its tropical climate. Capital: Mjimkuu.
 
-<img src="Nova Terra_ A Reference Document/media/image51.png"
+<img src="Nova Terra_ A Reference Document/media/image54.png"
 style="width:2.95276in;height:1.9685in" />
 
 **Bazookia (Bazoukia):** A small federation of 180 communes with no
@@ -8396,7 +8643,7 @@ during the Great War, meaning that when they have disputes, they can get
 *violent*, to the point that most Bazookians would probably say that a
 civil war will happen soon. Capital: Bandar Khoras.
 
-<img src="Nova Terra_ A Reference Document/media/image13.png"
+<img src="Nova Terra_ A Reference Document/media/image2.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Otterburg:** A small island nation to the southeast of Horonyia and
@@ -8436,7 +8683,7 @@ Dai-Kokuese megacorporations buy their resources. The flag of Otterburg
 has three yellow stripes on a red field, with a blue band on the hoist
 bearing an otter argent regardant. Capital: Admiralty District.
 
-<img src="Nova Terra_ A Reference Document/media/image21.png"
+<img src="Nova Terra_ A Reference Document/media/image28.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Linnia:** An even smaller and more isolationist mountain kingdom
@@ -8451,7 +8698,7 @@ take. The people there are often shy and suspicious but are fairly
 decent people once you get to know them, a rarity on Nova Terra.
 Capital: Thkala.
 
-<img src="Nova Terra_ A Reference Document/media/image2.png"
+<img src="Nova Terra_ A Reference Document/media/image16.png"
 style="width:2.95186in;height:1.9685in" />
 
 **Oblej:** A city-state under Community of Nations protection enclaved
@@ -8483,7 +8730,7 @@ unconducive to intensive agriculture. As a result, the country is
 overcrowded, anarchic, impoverished and unequal. The subsistence economy
 is focused on hunting, forestry and fishing. Capital: Mordoni.
 
-<img src="Nova Terra_ A Reference Document/media/image23.png"
+<img src="Nova Terra_ A Reference Document/media/image25.png"
 style="width:2.6252in;height:1.9685in" />
 
 **Cavella Islands:** A small volcanic archipelagic republic located off
@@ -8776,28 +9023,28 @@ flexibility and passenger space.
 processes, often leading to computer integration and adoption of digital
 systems for the distribution of information; is a current cultural and
 scientific fascination across Nova Terra. Computers exist but are
-usually large mainframes; like ICC’s Z1, the first computer powered by
-integrated circuits (first sold for business, government, military and
-educational clients in 1959 for the low price of ₡133,000+), widely
-adopted (and copied) across Nova Terra for such utilities as planning
-industrial production and simulating physics. powered by increasingly
-advanced programmable chips. Socialist nations in particular have taken
-interest in this due to the potential benefits of a cybernetically
-planned economy like the Canausbelite OGAS project that began in 1958.
-In fact, the UTP has already begun work on a wide-area packet-switching
-network along the lines of our TCP/IP protocol in the form of Résapra,
-intended for academic and military use. Although the technical details
-are distinct, Rapusia has a system similar in intent known as NetzRAM.
-Factories in richer parts of the world (like Dai-Koku) are beginning to
-supplement their human workers with automated tools, now using programs
-instead of delay circuits. Semiconductors are already important enough
-that Dai-Koku and the Commonwealth (through their corporations;
-respectively Horitoshi and Halifax Semiconductor) have a rivalry over
-who can make the better integrated circuits and chips. This scientific
-and technological competition is enthusiastically supported by
-governments and their various state-owned corporations, which often
-provide angel capital for those who want to develop such advanced
-technologies.
+usually large mainframes; like the International Cybernetics Company’s
+Z1, the first computer powered by integrated circuits (first sold for
+business, government, military and educational clients in 1959 for the
+low price of ₡133,000+), widely adopted (and copied) across Nova Terra
+for such utilities as planning industrial production and simulating
+physics. powered by increasingly advanced programmable chips. Socialist
+nations in particular have taken interest in this due to the potential
+benefits of a cybernetically planned economy like the Canausbelite OGAS
+project that began in 1958. In fact, the UTP has already begun work on a
+wide-area packet-switching network along the lines of our TCP/IP
+protocol in the form of Résapra, intended for academic and military use.
+Although the technical details are distinct, Rapusia has a system
+similar in intent known as NetzRAM. Factories in richer parts of the
+world (like Dai-Koku) are beginning to supplement their human workers
+with automated tools, now using programs instead of delay circuits.
+Semiconductors are already important enough that Dai-Koku and the
+Commonwealth (through their corporations; respectively Horitoshi and
+Halifax Semiconductor) have a rivalry over who can make the better
+integrated circuits and chips. This scientific and technological
+competition is enthusiastically supported by governments and their
+various state-owned corporations, which often provide angel capital for
+those who want to develop such advanced technologies.
 
 **Major corporations:** Many corporations exist on Nova Terra, from
 defence contractors (like Commonwealth Engineering of the Commonwealth)
@@ -10191,27 +10438,28 @@ translations:
 
 - Commonwealth: For King/Queen and Country! Huzzah! (pronounced more
   like “HOO-zah!” in practice) For our freedom and yours! Faugh a
-  Ballagh! (Clear the way! Used by Irish units) Aera! (Wind! Used by
+  Ballagh! (Clear the way! Used by Irish units) Αέρα! (Wind! Used by
   Atlantean units)
 
 - Puschinia: Slava Puschini! (Glory to Puschinia!)—Heroiam slava! (Glory
   to the heroes!) Vony ne proydut! (They shall not pass!) Z namy boh!
   (God with us!)
 
-- Dai-Koku: Tennoheika banzai! (May the Emperor live for ten thousand
-  years!) Banzai! (Ten thousand years! A shortened version of the
-  former) Ei-ei-oh! Ganbatte! (Do your best!)
+- Dai-Koku: 天皇陛下万歳！ (May the Emperor live for ten thousand
+  years!) 万歳！ (Ten thousand years! A shortened version of the former)
+  えいえいおー！ 頑張って！ (Do your best!)
 
 - Diplomatians: Ealle for Folcland! (All for Diplomatians!) For tham
   godum! (For the Gods!) Pistolbutere! (Peanut butter!)
 
-- Ishanis: Sha shou! (Killers!)
+- Ishanis: 殺手！(Killers!)
 
 - Auxur: Auxur vitrix! (Auxur (will be) victorious!) Mors! (Death!)
 
 - Monte Bianco: Il Monte trema! (The Mountain quakes!)
 
-- Qurkian-speaking countries: Allahu akbar! (God is the greatest!)
+- Qurkian-speaking countries: ‏<span dir="rtl">الله أكبر</span>!‏ (God is
+  the greatest!)
 
 - Skiyia: ¡Arriba Scia! (Onwards Skiyia!) ¡Santiago! (Saint James!)
   ¡Libertad! (Freedom!)
@@ -10331,6 +10579,7 @@ language. A table of the analogies is presented below:
 | Undestanindestrean       | Mongolian                                 |
 | Linnian                  | Dzongkha                                  |
 | Yukien                   | Manchu                                    |
+| Leleme                   | Sotho                                     |
 | Interlandian             | Esperanto                                 |
 
 **Writing systems:** Nova Terra has several major writing systems, the
@@ -10589,10 +10838,11 @@ Universal Declaration of Human Dignity, though, is the closest thing
 anyone has to an articulation of what a human would have in an ideal
 world from a Nova Terran perspective: in general terms, freedom from
 arbitrary repression by their own government and the smallest number of
-guaranteed rights that would not cause a violent argument. This high
-standard, however, is frequently violated by the nations of Nova Terra,
-typically provoking strongly worded open letters signed by noted
-activists, NGOs and public figures.
+guaranteed rights that would not cause a violent argument (Canausbel
+objected to its lack of positive rights and Rapusia wasn’t even included
+in the drafting process). This high standard, however, is frequently
+violated by the nations of Nova Terra, typically provoking strongly
+worded open letters signed by noted activists, NGOs and public figures.
 
 **Women’s rights:** In most Nova Terran countries (using Rapusia as an
 example for laws), abortion is broadly illegal except in cases of danger
@@ -10629,7 +10879,9 @@ and eventually you might simply become “one of the guys.” You might even
 be teased about who you’re going to marry, and still other, more
 self-aware soldiers (if you’re already married) might joke that you’ll
 be doomed to die horribly if you look at any keepsake of your spouse,
-much like any other soldier.
+much like any other soldier. Not to mention, during the Great War,
+nurses deployed to especially brutal fronts eventually developed a sense
+of camaraderie with the soldiers they served.
 
 **LGBTQ+ rights:** A general stance of apathy exists on Nova Terra
 towards most sexual minorities. Lesbianism has generally been
